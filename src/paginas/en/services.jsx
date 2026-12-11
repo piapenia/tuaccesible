@@ -29,19 +29,17 @@ export default function Services() {
           ["working-terms", "Working terms"],
         ]}
       />
-      <p>Manual testing is carried out by a team of native screen reader users. We do a thorough technical review, focused on what a native, everyday user of this technology would experience and pay attention to.</p>
-      <p><strong>Quoting costs nothing.</strong> With the site's address, the number and variety of templates, the journeys to review and details about any private areas, we give you a fixed scope, price and timeline within a week, in writing and before we start.</p>
-      <p>We don't publish a price list, because no two sites are alike.</p>
-      <p>This first step tells you the price and timeline. It doesn't include the list of fixes. For that we offer the Express audit, which also sharpens the quote for the overall job, since by then we know the relevant details.</p>
+      <p>Manual testing is done by people who use a screen reader every day, for work and for everything else. That's how we find the barriers automated tools miss: a form you can't submit, a menu that won't open from the keyboard, a button the screen reader announces with no name.</p>
+      <p><strong>Quotes are free and come in writing.</strong> To put one together we need the site's address, how many different templates it has, which journeys to test (signing up or checking out, for example) and whether any parts sit behind a login. With that, within a week, we send you a fixed scope, price and timeline before any work starts.</p>
+      <p>We don't publish rates because the price depends on those details. The quote doesn't include the list of issues either: if you want to see them before you decide, start with the Express audit, which also sharpens the quote for the full job.</p>
       <Seccion numero="01" titulo="Express audit" id="express-audit">
         <div className="prose">
-          <p>A quick web accessibility diagnosis that shows you the overall picture before you commit to a full project. We review the home page at minimum, and add key links depending on the site. It's a first-level look.</p>
-          <p>It's a general report on the current state of the site, and doesn't replace the page-by-page report. Delivered in 2 to 3 business days.</p>
-          <p>This service is paid in full when you hire it.</p>
+          <p>A quick diagnosis to see where your site stands before you commit to a full project. We manually review the home page and the site's key links, and within 2 to 3 business days we tell you what's most serious and where to go next.</p>
+          <p>It doesn't replace the page-by-page report. It's paid in full when you book it.</p>
           <Desplegable resumen="What the express audit includes">
             <ul>
               <li>A manual review of the home page and a selection of key links.</li>
-              <li>Direct observations, ordered by what has the most impact.</li>
+              <li>What we found, ordered by how much it affects the people using the site.</li>
               <li>A concrete recommendation on where to go next.</li>
             </ul>
             <p><strong>What it doesn't include:</strong> the page-by-page report or the full criteria table. That's what the Site audit adds.</p>
@@ -51,16 +49,33 @@ export default function Services() {
       </Seccion>
       <Seccion numero="02" titulo="Site audit" id="site-audit">
         <div className="prose">
-          <p>The industry norm is to audit a representative sample of 8 to 15 pages; we review all of it, page by page, against Level AA at minimum.</p>
+          <p>We review every page of the site, one by one, against WCAG 2.2 Level AA. The industry norm is to audit a sample of 8 to 15 pages. We don't sample: a barrier on a page that wasn't in the sample is still there for the person who uses it.</p>
+          <p>Every issue comes with what your team needs to fix it without having to come back to us with questions.</p>
           <Desplegable resumen="What the site audit includes">
             <ul>
-              <li>Evaluation page by page and link by link, not a sample.</li>
-              <li>Level AA as the minimum, with AAA suggested wherever it's achievable.</li>
-              <li>A full report with criteria table, screenshots and examples.</li>
-              <li>Both halves of the audit: the functional side, with keyboard and screen reader, and the visual side.</li>
+              <li>Testing with the keyboard and a screen reader, plus the visual review.</li>
+              <li>Each issue with the WCAG criterion it fails, its level, where it appears, the steps to reproduce it and an acceptance criterion for closing it.</li>
+              <li>The proposed fix, not just the problem.</li>
+              <li>Issues ordered by how much they stop someone from doing what they came to do, not by how many rules they break.</li>
+              <li>If the same failure comes from a component repeated across the site, we report it once, with the list of screens where it shows up. Your team sees the real workload: one fix, not a hundred.</li>
+              <li>The full criteria table, including what does pass. It's the basis for an accessibility statement and what you'll be asked for when a client or a lawyer wants evidence.</li>
+              <li>Level AAA suggested wherever it's achievable.</li>
+              <li>Two readings: before delivery, another person on the team reviews the priorities.</li>
               <li>A wrap-up call to go through the findings with anyone from your team you'd like to bring in.</li>
             </ul>
-            <p><strong>How it differs from the Express audit:</strong> the Express audit tells you whether you have a problem. This one tells you exactly which, where and with what priority, in a document that serves as the basis for an accessibility statement.</p>
+            <p><strong>How it differs from the Express audit:</strong> the Express audit tells you whether you have a problem. This one tells you exactly which, where and with what priority.</p>
+          </Desplegable>
+          <Desplegable resumen="What an issue looks like in the report">
+            <p>This example is made up, to show the format.</p>
+            <ul>
+              <li><strong>What happens:</strong> the button that closes the cart has no name. NVDA announces it only as “button”.</li>
+              <li><strong>Criterion:</strong> WCAG 4.1.2 Name, Role, Value (Level A).</li>
+              <li><strong>Where:</strong> the cart, on every page of the store.</li>
+              <li><strong>Priority:</strong> high. A screen reader user can't tell which button takes them back to the store.</li>
+              <li><strong>How to reproduce it:</strong> with NVDA and Chrome, open the cart and press Tab until you reach the first button.</li>
+              <li><strong>Proposed fix:</strong> give the button an accessible name, for example with <code>aria-label="Close cart"</code>.</li>
+              <li><strong>When it's closed:</strong> when NVDA announces “Close cart, button”.</li>
+            </ul>
           </Desplegable>
           <p><Boton href="/en/contact-us/" variante="secundario">Get a quote for a site audit</Boton></p>
         </div>
@@ -107,7 +122,8 @@ export default function Services() {
       </Seccion>
       <Seccion numero="06" titulo="How we audit web accessibility" id="how-we-audit">
         <div className="prose">
-          <p>We combine automated tools with manual review using screen readers: NVDA, JAWS, Windows Narrator and TalkBack for Android.</p>
+          <p>We combine automated tools with manual review. Today we test with these screen readers: NVDA, JAWS and Narrator on Windows, and TalkBack on Android.</p>
+          <p>We don't test with VoiceOver on iPhone, iPad or Mac yet, because we don't have our own Apple devices. We're working on adding them. If your project needs iOS or macOS testing, tell us when you ask for a quote and we'll tell you what we can cover and from when.</p>
           <p>We work from WCAG 2.2 as the common baseline. From there we evaluate against the relevant framework: EN 301 549 and the European Accessibility Act, the EAA, in Europe; ADA and Section 508 in the United States; or the applicable national regulation in Latin America. To make sure which law you have to comply with, check <a href="/en/legal-requirements/">which accessibility law applies to you</a>.</p>
           <p>We don't stop at websites. We audit Android apps, PDF and EPUB documents, desktop software and browser extensions.</p>
           <p>Every report is tailored to whoever receives it. We deliver in the following formats:</p>

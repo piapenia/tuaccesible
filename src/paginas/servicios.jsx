@@ -29,19 +29,17 @@ export default function Servicios() {
           ["condiciones-de-trabajo", "Condiciones de trabajo"],
         ]}
       />
-      <p>Las pruebas manuales están a cargo de un equipo de usuarios nativos de lector de pantalla. Realizamos una revisión técnica a fondo, enfocándonos en lo que experimentaría y tomaría en cuenta un usuario nativo y habitual de esta tecnología.</p>
-      <p><strong>Presupuestar no cuesta nada.</strong> Con la dirección del sitio web, número y variedad de plantillas, recorridos a revisar y especificaciones sobre áreas privadas, te informamos alcance, precio y plazo cerrados en una semana, por escrito y antes de empezar.</p>
-      <p>No manejamos tarifario público, entendiendo que no existen dos sitios iguales.</p>
-      <p>Esta primera instancia te informa precio y plazo. No incluye la lista de correcciones. Para ello ofrecemos la auditoría exprés, que en adición afina el presupuesto del trabajo general, conociendo para entonces los detalles y pormenores pertinentes.</p>
+      <p>Las pruebas manuales las hacemos personas que usamos un lector de pantalla todos los días, para trabajar y para todo lo demás. Así aparecen las barreras que una herramienta automática no marca: un formulario que no se puede enviar, un menú que no se abre con el teclado, un botón que el lector anuncia sin nombre.</p>
+      <p><strong>El presupuesto es gratis y llega por escrito.</strong> Para armarlo necesitamos la dirección del sitio, cuántas plantillas distintas tiene, qué recorridos hay que probar (por ejemplo, registrarse o comprar) y si hay partes que piden usuario y contraseña. Con eso, en una semana te mandamos el alcance, el precio y el plazo cerrados, antes de empezar.</p>
+      <p>No publicamos tarifas porque el precio depende de esos datos. El presupuesto tampoco trae la lista de problemas: si quieres verlos antes de decidir, empieza por la auditoría exprés, que además ajusta el presupuesto del trabajo completo.</p>
       <Seccion numero="01" titulo="Auditoría exprés" id="auditoria-expres">
         <div className="prose">
-          <p>Diagnóstico rápido de accesibilidad web, que permite conocer la situación general antes de comprometer un proyecto al completo. Revisamos como mínimo la página de inicio, y sumamos los enlaces clave según el sitio. Es una observación de primer nivel.</p>
-          <p>Es un informe general sobre el estado actual del sitio, no sustituyendo al informe página por página. Entrega en 2 a 3 días hábiles.</p>
-          <p>Este servicio se abona íntegro al contratar.</p>
+          <p>Un diagnóstico rápido para saber cómo está tu sitio antes de comprometerte con un proyecto entero. Revisamos a mano la página de inicio y los enlaces clave del sitio, y en 2 a 3 días hábiles te decimos qué es lo más grave y por dónde seguir.</p>
+          <p>No reemplaza al informe página por página. Se abona entera al contratarla.</p>
           <Desplegable resumen="Qué incluye la auditoría exprés">
             <ul>
               <li>Revisión manual de la página de inicio y de una selección de enlaces clave.</li>
-              <li>Observaciones directas, ordenadas por lo que más impacta.</li>
+              <li>Lo que encontramos, ordenado por cuánto afecta a quien usa el sitio.</li>
               <li>Una recomendación concreta de por dónde seguir.</li>
             </ul>
             <p><strong>Lo que no incluye:</strong> el informe página por página ni la tabla de criterios completa. Eso es lo que agrega la auditoría de sitio.</p>
@@ -51,16 +49,33 @@ export default function Servicios() {
       </Seccion>
       <Seccion numero="02" titulo="Auditoría de sitio" id="auditoria-de-sitio">
         <div className="prose">
-          <p>Lo habitual en el sector es auditar una muestra representativa de entre 8 y 15 páginas; nosotros revisamos la totalidad, página por página, contra el nivel AA como mínimo.</p>
+          <p>Revisamos todas las páginas del sitio, una por una, contra WCAG 2.2 nivel AA. Lo habitual en el sector es auditar una muestra de 8 a 15 páginas. Nosotros no trabajamos con muestras: una barrera en una página que no entró en la muestra sigue ahí para la persona que la usa.</p>
+          <p>Cada problema llega con lo que tu equipo necesita para corregirlo sin tener que volver a preguntarnos.</p>
           <Desplegable resumen="Qué incluye la auditoría de sitio">
             <ul>
-              <li>Evaluación página por página y enlace por enlace, no una muestra.</li>
-              <li>Nivel AA como mínimo, con AAA sugerido donde sea alcanzable.</li>
-              <li>Informe completo con tabla de criterios, capturas y ejemplos.</li>
-              <li>Las dos caras de la auditoría: la funcional, con teclado y lector de pantalla, y también la visual.</li>
+              <li>Pruebas con teclado y con lector de pantalla, y también la revisión visual.</li>
+              <li>Cada incidencia con el criterio WCAG que incumple, su nivel, dónde aparece, los pasos para reproducirla y un criterio de aceptación para darla por cerrada.</li>
+              <li>La corrección propuesta, no solo el problema señalado.</li>
+              <li>Las incidencias ordenadas por cuánto le impiden a una persona hacer lo que vino a hacer, no por cuántas reglas fallan.</li>
+              <li>Si el mismo fallo viene de un componente que se repite en todo el sitio, lo informamos una sola vez, con la lista de pantallas donde aparece. Así tu equipo ve el trabajo real: una corrección, no cien.</li>
+              <li>La tabla de criterios completa, incluido lo que sí se cumple. Es la base de una declaración de accesibilidad y lo que te van a pedir si un cliente o un abogado quiere pruebas.</li>
+              <li>Nivel AAA sugerido donde se pueda alcanzar.</li>
+              <li>Dos lecturas: antes de la entrega, otra persona del equipo revisa las prioridades.</li>
               <li>Una llamada de cierre para repasar los hallazgos con quien quieras sumar de tu equipo.</li>
             </ul>
-            <p><strong>La diferencia con la exprés:</strong> la exprés te dice si tienes un problema. Esta te dice exactamente cuál, dónde y con qué prioridad, en un documento que sirve como base de una declaración de accesibilidad.</p>
+            <p><strong>La diferencia con la exprés:</strong> la exprés te dice si tienes un problema. Esta te dice exactamente cuál, dónde y con qué prioridad.</p>
+          </Desplegable>
+          <Desplegable resumen="Así se ve una incidencia en el informe">
+            <p>Este ejemplo es inventado, para mostrar el formato.</p>
+            <ul>
+              <li><strong>Qué pasa:</strong> el botón que cierra el carrito no tiene nombre. NVDA lo anuncia solo como «botón».</li>
+              <li><strong>Criterio:</strong> WCAG 4.1.2 Nombre, función, valor (nivel A).</li>
+              <li><strong>Dónde:</strong> el carrito, en todas las páginas de la tienda.</li>
+              <li><strong>Prioridad:</strong> alta. Quien usa lector de pantalla no sabe cuál es el botón para volver a la tienda.</li>
+              <li><strong>Cómo reproducirlo:</strong> con NVDA y Chrome, abrir el carrito y avanzar con Tab hasta el primer botón.</li>
+              <li><strong>Corrección propuesta:</strong> darle al botón un nombre accesible, por ejemplo con <code>aria-label="Cerrar carrito"</code>.</li>
+              <li><strong>Cuándo se da por cerrada:</strong> cuando NVDA anuncia «Cerrar carrito, botón».</li>
+            </ul>
           </Desplegable>
           <p><Boton href="/contactanos/" variante="secundario">Pedir presupuesto de auditoría de sitio</Boton></p>
         </div>
@@ -107,7 +122,8 @@ export default function Servicios() {
       </Seccion>
       <Seccion numero="06" titulo="Cómo auditamos la accesibilidad web" id="como-auditamos">
         <div className="prose">
-          <p>Combinamos herramientas automáticas con revisión manual usando lectores de pantalla: NVDA, JAWS, el Narrador de Windows y TalkBack para Android.</p>
+          <p>Combinamos herramientas automáticas con revisión manual. Hoy probamos con estos lectores de pantalla: NVDA, JAWS y el Narrador en Windows, y TalkBack en Android.</p>
+          <p>Todavía no probamos con VoiceOver en iPhone, iPad ni Mac, porque no tenemos esos equipos propios. Estamos trabajando para sumarlos. Si tu proyecto necesita pruebas en iOS o macOS, dínoslo al pedir presupuesto y te decimos qué podemos cubrir y desde cuándo.</p>
           <p>Trabajamos sobre WCAG 2.2 como base común. Desde ahí evaluamos contra el marco pertinente: EN 301 549 y la Ley Europea de Accesibilidad, la EAA, en Europa; ADA y Section 508 en Estados Unidos; o la normativa nacional que corresponda en América Latina. Para asegurarte de qué ley debes acatar, consúltalo en <a href="/normativa-legal/">qué ley de accesibilidad te obliga</a>.</p>
           <p>No nos limitamos a sitios web. Auditamos aplicaciones Android, documentos PDF y EPUB, software de escritorio y extensiones de navegador.</p>
           <p>Cada informe se adapta al destinatario. Ofrecemos entrega en los siguientes formatos:</p>
