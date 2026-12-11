@@ -124,7 +124,7 @@ export default function Services() {
         <div className="prose">
           <p>I combine automated tools with manual review, using these screen readers: NVDA, JAWS and Narrator on Windows, TalkBack on Android, and VoiceOver on iPhone, iPad and Mac.</p>
           <p>iOS and macOS testing is scheduled on request: if your project needs it, tell me when you ask for a quote and we'll agree on dates.</p>
-          <p>I work from WCAG 2.2 as the common baseline. From there I evaluate against the relevant framework: EN 301 549 and the European Accessibility Act, the EAA, in Europe; ADA and Section 508 in the United States; or the applicable national regulation in Latin America. To make sure which law you have to comply with, check <a href="/en/legal-requirements/">which accessibility law applies to you</a>.</p>
+          <p>I work from WCAG 2.2 as the common baseline. From there I evaluate against the relevant framework: EN 301 549 and the European Accessibility Act, the EAA, in Europe; ADA and Section 508 in the United States; or the applicable national regulation in Latin America. To make sure which law you have to comply with, check <a href="/en/legal-requirements/">which accessibility law applies to you</a>. If you sell in Spain, I go into detail in <a href="/en/accessibility-act-spain/">Spain's accessibility law</a>.</p>
           <p>I don't stop at websites. I audit Android apps, PDF and EPUB documents, desktop software and browser extensions.</p>
           <p>Every report is tailored to whoever receives it. I deliver in the following formats:</p>
           <ul>

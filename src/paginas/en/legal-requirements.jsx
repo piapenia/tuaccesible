@@ -51,6 +51,7 @@ export default function LegalRequirements() {
         <div className="prose">
           <p>The Spanish law that carries the EAA into national law, its transposition, is <strong>Law 11/2023</strong>. The penalty regime is that of Royal Legislative Decree 1/2013, the general law on the rights of persons with disabilities, with three levels of infringement and fines ranging from €301 to €1,000,000.</p>
           <p><strong>Royal Decree 193/2023</strong> states that it will be complemented by the rule that transposes the EAA, so it doesn't transpose it itself. It implements Royal Legislative Decree 1/2013 and <strong>applies to anyone offering goods or services to the public</strong>.</p>
+          <p>If you have a website or an app and sell to consumers in Spain, I explain what it asks for and how I help you comply in <a href="/en/accessibility-act-spain/">Spain's accessibility law</a>.</p>
         </div>
       </Seccion>
       <Seccion numero="03" titulo="Operating in the United States" id="united-states">

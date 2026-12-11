@@ -124,7 +124,7 @@ export default function Servicios() {
         <div className="prose">
           <p>Combino herramientas automáticas con revisión manual, con estos lectores de pantalla: NVDA, JAWS y el Narrador en Windows, TalkBack en Android y VoiceOver en iPhone, iPad y Mac.</p>
           <p>Las pruebas en iOS y macOS se coordinan según disponibilidad: si tu proyecto las necesita, dímelo al pedir presupuesto y acordamos las fechas.</p>
-          <p>Trabajo sobre WCAG 2.2 como base común. Desde ahí evalúo contra el marco pertinente: EN 301 549 y la Ley Europea de Accesibilidad, la EAA, en Europa; ADA y Section 508 en Estados Unidos; o la normativa nacional que corresponda en América Latina. Para asegurarte de qué ley debes acatar, consúltalo en <a href="/normativa-legal/">qué ley de accesibilidad te obliga</a>.</p>
+          <p>Trabajo sobre WCAG 2.2 como base común. Desde ahí evalúo contra el marco pertinente: EN 301 549 y la Ley Europea de Accesibilidad, la EAA, en Europa; ADA y Section 508 en Estados Unidos; o la normativa nacional que corresponda en América Latina. Para asegurarte de qué ley debes acatar, consúltalo en <a href="/normativa-legal/">qué ley de accesibilidad te obliga</a>. Si vendes en España, lo detallo en <a href="/ley-accesibilidad-espana/">la ley de accesibilidad en España</a>.</p>
           <p>No me limito a sitios web. Audito aplicaciones Android, documentos PDF y EPUB, software de escritorio y extensiones de navegador.</p>
           <p>Cada informe se adapta al destinatario. Ofrezco entrega en los siguientes formatos:</p>
           <ul>
