@@ -1,4 +1,5 @@
 import { Indice } from "../componentes/Indice.jsx";
+import { EnlaceCorreo } from "../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "es",
@@ -29,7 +30,7 @@ export default function Privacidad() {
       />
       <div className="prose">
         <h2 id="quien-trata-tus-datos">Quién trata tus datos</h2>
-        <p>La responsable del tratamiento es María Pía Peña Foissac, que opera este sitio bajo el nombre de tuaccesible. Para cualquier asunto relacionado con tus datos, el canal es <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>.</p>
+        <p>La responsable del tratamiento es María Pía Peña Foissac, que opera este sitio bajo el nombre de tuaccesible. Para cualquier asunto relacionado con tus datos, el canal es <EnlaceCorreo />.</p>
         <p>tuaccesible trabaja desde Argentina, un país al que la Comisión Europea reconoce decisión de adecuación. En la práctica eso significa que un cliente de la Unión Europea puede enviarnos datos personales sin firmar cláusulas contractuales tipo ni ningún otro mecanismo de transferencia adicional.</p>
         <h2 id="que-datos-recogemos">Qué datos recogemos y para qué</h2>
         <p>Solo los que escribes tú. Este sitio no tiene registro de usuarios, ni carrito, ni área privada, ni ningún formulario más que los dos que siguen.</p>
@@ -57,7 +58,7 @@ export default function Privacidad() {
         <p>Si cambias algo en las <a href="/preferencias/">preferencias de visualización</a>, el sitio guarda lo que elegiste (tema, contraste, tamaño del texto y escala de grises) con la clave <code>tuaccesible-visualizacion</code>, para aplicarlo en todas las páginas. El botón de esa página que vuelve a los ajustes del sistema la borra.</p>
         <p>Ninguna de las dos es una cookie, no viajan a ningún servidor y no identifican a nadie. Puedes borrarlas desde las opciones de tu navegador, y el sitio sigue funcionando igual.</p>
         <h2 id="tus-derechos">Tus derechos</h2>
-        <p>Puedes pedir acceso a tus datos, su rectificación o su supresión; puedes limitar u oponerte a que los tratemos, pedir que te los entreguemos en un formato que puedas llevarte, y retirar el consentimiento que hayas dado. Se ejerce todo escribiendo a <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>, y respondemos en el plazo máximo de un mes.</p>
+        <p>Puedes pedir acceso a tus datos, su rectificación o su supresión; puedes limitar u oponerte a que los tratemos, pedir que te los entreguemos en un formato que puedas llevarte, y retirar el consentimiento que hayas dado. Se ejerce todo escribiendo a <EnlaceCorreo />, y respondemos en el plazo máximo de un mes.</p>
         <p>Si crees que no tratamos bien tus datos, puedes reclamar ante la autoridad de control de tu país. En España es la Agencia Española de Protección de Datos.</p>
         <h2 id="cambios">Cambios en esta política</h2>
         <p>Si algo cambia, cambia también la fecha de arriba. Si el cambio afecta a lo que hacemos con tus datos y no solo a la redacción, lo decimos en esta misma página.</p>

@@ -1,4 +1,5 @@
 import { Indice } from "../../componentes/Indice.jsx";
+import { EnlaceCorreo } from "../../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "en",
@@ -43,7 +44,7 @@ export default function AccessibilityStatement() {
         <p>As of today, we know of no unresolved Level AA barrier on this site. And to be clear about what we don't claim: we don't claim conformance with every AAA criterion. Level AAA is applied where it's reasonably achievable, criterion by criterion. The W3C itself advises against requiring full AAA across a whole site, and we agree.</p>
         <p>This site embeds no video, no audio, and no third-party content of any kind. Anything we deliver to a client during an engagement, reports and session recordings included, goes out as files and isn't part of this site.</p>
         <h2 id="report-a-problem">Report a problem</h2>
-        <p>Found an accessibility barrier on this site? Email <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>. We're an accessibility consulting firm, so a barrier report about our own site goes straight to the front of the queue, and you'll hear back within two business days.</p>
+        <p>Found an accessibility barrier on this site? Email <EnlaceCorreo />. We're an accessibility consulting firm, so a barrier report about our own site goes straight to the front of the queue, and you'll hear back within two business days.</p>
         <h2 id="date">Date</h2>
         <p>Published August 19, 2026. This is a living document: we update it after every real review of the site, not on a fixed calendar date.</p>
       </div>

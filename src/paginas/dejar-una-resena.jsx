@@ -2,6 +2,7 @@ import { FormularioWeb3Forms } from "../componentes/formularios/FormularioWeb3Fo
 import { ProteccionDeDatos } from "../componentes/formularios/ProteccionDeDatos.jsx";
 import { Boton } from "../componentes/Boton.jsx";
 import { Campo } from "../componentes/Campo.jsx";
+import { EnlaceCorreo } from "../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "es",
@@ -53,7 +54,7 @@ export default function DejarUnaResena() {
         </Campo>
         <ProteccionDeDatos>
           <p>Protección de datos, en corto: tuaccesible usa lo que escribes aquí para publicar tu reseña, siempre con tu autorización y después de revisarla.</p>
-          <p>El formulario lo procesa Web3Forms, un proveedor con servidores en Estados Unidos. Puedes retirar la autorización o pedir que borremos la reseña cuando quieras escribiendo a <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>. El detalle completo está en la <a href="/privacidad/">política de privacidad</a>.</p>
+          <p>El formulario lo procesa Web3Forms, un proveedor con servidores en Estados Unidos. Puedes retirar la autorización o pedir que borremos la reseña cuando quieras escribiendo a <EnlaceCorreo />. El detalle completo está en la <a href="/privacidad/">política de privacidad</a>.</p>
         </ProteccionDeDatos>
         <Boton tipo="submit">Enviar reseña</Boton>
       </FormularioWeb3Forms>

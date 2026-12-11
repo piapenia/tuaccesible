@@ -1,4 +1,5 @@
 import { Indice } from "../componentes/Indice.jsx";
+import { EnlaceCorreo } from "../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "es",
@@ -43,7 +44,7 @@ export default function DeclaracionAccesibilidad() {
         <p>A la fecha de esta declaración no conocemos ninguna barrera pendiente de nivel AA en este sitio. Sí conviene decir con claridad que no se declara conformidad con todos los criterios AAA: el AAA se aplica donde es razonablemente alcanzable, criterio por criterio, y el propio W3C desaconseja exigirlo como política general de un sitio completo.</p>
         <p>Este sitio no incrusta video, ni audio, ni contenido de terceros de ningún tipo. Los materiales que se entregan a un cliente dentro de un encargo (informes, grabaciones de sesiones) viajan como archivos y no forman parte de este sitio.</p>
         <h2 id="reportar-un-problema">Reportar un problema</h2>
-        <p>Si encuentras una barrera de accesibilidad en este sitio, escríbenos a <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>. Como consultora de accesibilidad, un reporte tuyo sobre nuestro propio sitio se atiende con prioridad.</p>
+        <p>Si encuentras una barrera de accesibilidad en este sitio, escríbenos a <EnlaceCorreo />. Como consultora de accesibilidad, un reporte tuyo sobre nuestro propio sitio se atiende con prioridad.</p>
         <h2 id="fecha">Fecha</h2>
         <p>Declaración publicada en agosto de 2026. Es un documento vivo: se actualiza con cada revisión real del sitio, no en una fecha fija predeterminada.</p>
       </div>

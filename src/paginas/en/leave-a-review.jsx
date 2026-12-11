@@ -2,6 +2,7 @@ import { FormularioWeb3Forms } from "../../componentes/formularios/FormularioWeb
 import { ProteccionDeDatos } from "../../componentes/formularios/ProteccionDeDatos.jsx";
 import { Boton } from "../../componentes/Boton.jsx";
 import { Campo } from "../../componentes/Campo.jsx";
+import { EnlaceCorreo } from "../../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "en",
@@ -53,7 +54,7 @@ export default function LeaveAReview() {
         </Campo>
         <ProteccionDeDatos>
           <p><strong>The short version.</strong> We use what you write here to publish your review, only with your permission and only after we've read it.</p>
-          <p>The form is handled by Web3Forms, our data processor, whose servers are in the United States. You can withdraw your permission or ask us to take the review down at any time at <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>. The full details are in our <a href="/en/privacy/">privacy policy</a>.</p>
+          <p>The form is handled by Web3Forms, our data processor, whose servers are in the United States. You can withdraw your permission or ask us to take the review down at any time at <EnlaceCorreo />. The full details are in our <a href="/en/privacy/">privacy policy</a>.</p>
         </ProteccionDeDatos>
         <Boton tipo="submit">Submit review</Boton>
       </FormularioWeb3Forms>

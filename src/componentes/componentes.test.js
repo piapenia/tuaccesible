@@ -24,7 +24,7 @@ before(async () => {
     server: { middlewareMode: true, hmr: false, watch: null },
     optimizeDeps: { noDiscovery: true, include: [] },
   });
-  for (const nombre of ["Icono", "Boton", "Tarjetas", "Campo", "Aviso", "Desplegable", "Seccion", "Banda", "Credenciales", "Encabezado", "PieDePagina", "Indice", "Sitio", "PreferenciasVisualizacion"]) {
+  for (const nombre of ["Icono", "Boton", "Tarjetas", "Campo", "Aviso", "Desplegable", "Seccion", "Banda", "Credenciales", "Encabezado", "PieDePagina", "Indice", "Sitio", "PreferenciasVisualizacion", "EnlaceCorreo"]) {
     Object.assign(m, await vite.ssrLoadModule(`/src/componentes/${nombre}.jsx`));
   }
   iconos = await import("lucide-react");
@@ -107,6 +107,11 @@ test("Campo: etiqueta, ayuda y error unidos al control", () => {
   assert.match(casilla, /^<div class="campo campo--casilla"><input type="checkbox" id="consent"\/> <label for="consent"/);
 
   assert.throws(() => dibujar(h(m.Campo, { etiqueta: "Sin id" }, h("input", { type: "text" }))), /necesita un id/);
+});
+
+test("EnlaceCorreo: el correo de src/sitio.js, como destino y como texto", () => {
+  const html = dibujar(h(m.EnlaceCorreo));
+  assert.equal(html, '<a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>');
 });
 
 test("Aviso: parrafo comun, sin rol de alerta", () => {
