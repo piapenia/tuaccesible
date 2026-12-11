@@ -178,6 +178,10 @@ test("Encabezado: la franja de atajos va primero y el aviso de idioma queda dent
   }
   assert.match(html, /<button type="button" class="boton boton--secundario boton--chico" id="lang-banner-switch">/);
   assert.match(html, /<nav class="main-nav" aria-label="Main">/);
+  // El boton del menu sale escondido: sin JavaScript el menu queda abierto.
+  // navegacion.js lo muestra y busca la lista por aria-controls.
+  assert.match(html, /<nav class="main-nav" aria-label="Main"><button type="button" class="menu-boton" aria-expanded="true" aria-controls="menu-principal" hidden="">/);
+  assert.match(html, /<ul id="menu-principal">/);
   assert.equal(html.match(/aria-current="page"/g).length, 1);
   assert.match(html, /<a href="\/en\/services\/" aria-current="page">/);
   assert.match(html, /<a class="lang-switch" id="lang-switch-link" href="\/servicios\/" lang="es"><svg[^>]*aria-hidden="true"[^>]*>.*<\/svg>Español<\/a>/);

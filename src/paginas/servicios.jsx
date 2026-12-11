@@ -60,7 +60,7 @@ export default function Servicios() {
               <li>Si el mismo fallo viene de un componente que se repite en todo el sitio, lo informamos una sola vez, con la lista de pantallas donde aparece. Así tu equipo ve el trabajo real: una corrección, no cien.</li>
               <li>La tabla de criterios completa, incluido lo que sí se cumple. Es la base de una declaración de accesibilidad y lo que te van a pedir si un cliente o un abogado quiere pruebas.</li>
               <li>Nivel AAA sugerido donde se pueda alcanzar.</li>
-              <li>Dos lecturas: antes de la entrega, otra persona del equipo revisa las prioridades.</li>
+              <li>Dos lecturas: antes de la entrega, otra persona revisa las prioridades.</li>
               <li>Una llamada de cierre para repasar los hallazgos con quien quieras sumar de tu equipo.</li>
             </ul>
             <p><strong>La diferencia con la exprés:</strong> la exprés te dice si tienes un problema. Esta te dice exactamente cuál, dónde y con qué prioridad.</p>

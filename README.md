@@ -136,7 +136,7 @@ npx pa11y-ci --config .pa11yci-axe.cjs
   - `renderizar.jsx`: convierte cada página en un documento HTML y arma el sitemap y el robots.txt.
   - `cliente.jsx`: el JavaScript que llega al navegador en las páginas con islas.
   - `utilidades/`: dos funciones chicas, una que escapa texto para el HTML y otra que escribe los datos para buscadores.
-- `public/`: se copia tal cual al sitio publicado: `img/`, `js/lang.js` (el aviso de idioma), `js/visualizacion.js` (las preferencias de visualización), `js/count.js` (GoatCounter), `CNAME` y `.well-known/security.txt`.
+- `public/`: se copia tal cual al sitio publicado: `img/`, `js/lang.js` (el aviso de idioma), `js/visualizacion.js` (las preferencias de visualización), `js/navegacion.js` (el menú plegable y "Volver arriba" en el celular), `js/count.js` (GoatCounter), `CNAME` y `.well-known/security.txt`.
 - `scripts/`: `construir.js` (lo que corre `npm run build`) y `desarrollo.js` (lo que corre `npm run dev`).
 - `tools/`: el verificador de contraste y el generador de tarjetas sociales.
 - `docs/`: `contrato-api.md`, el contrato propuesto con el backend.

@@ -107,6 +107,7 @@ export function documentoHtml({ pagina, cuerpoHtml, desarrollo, origenApi, hojaD
     cuerpoHtml,
     "",
     '  <script src="/js/lang.js" defer></script>',
+    '  <script src="/js/navegacion.js" defer></script>',
     "",
     /* Analitica sin cookies. El archivo se sirve desde este dominio y no desde
        un servidor ajeno, para no abrir script-src a terceros. El pixel de

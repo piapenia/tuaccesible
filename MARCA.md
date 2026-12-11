@@ -146,7 +146,7 @@ subrayado: un rectángulo de esquinas redondeadas, en terracota.
 | `public/img/logo-marca-mono.svg` | Solo el símbolo, en `currentColor`: hereda el color de donde se ponga. Para sellos, grabados, o cualquier soporte de una tinta. |
 | `public/img/favicon.svg` | Icono de pestaña. Trae su propia versión oscura. |
 | `public/img/icono-180.png` | Icono de pantalla de inicio en iOS. Mosaico petróleo con la letra en blanco. |
-| `public/img/og-tuaccesible.png` | Tarjeta de 1200 × 630 que se ve cuando alguien comparte una página **en español** en LinkedIn, WhatsApp o Slack. |
+| `public/img/og-tuaccesible.png` | Tarjeta de 1200 × 630 que se ve cuando alguien comparte una página **en español** en LinkedIn, WhatsApp o Slack. Los textos van en Jost, la letra de los títulos del sitio. |
 | `public/img/og-tuaccesible-en.png` | La misma tarjeta para las páginas **en inglés**, con el lema traducido y ADA delante de EN 301 549, que es lo que reconoce un comprador estadounidense. `src/documento.js` elige una u otra según el idioma de la página. |
 
 Las dos tarjetas comparten geometría exacta: franja petróleo de 16 px arriba,

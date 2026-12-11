@@ -1,7 +1,7 @@
 /* Menu principal, en el mismo orden en los dos idiomas. */
 export const navegacion = {
   es: [
-    { url: "/", etiqueta: "Página de inicio" },
+    { url: "/", etiqueta: "Inicio" },
     { url: "/servicios/", etiqueta: "Servicios" },
     { url: "/normativa-legal/", etiqueta: "Normativa legal" },
     { url: "/quienes-somos/", etiqueta: "Quiénes somos" },
