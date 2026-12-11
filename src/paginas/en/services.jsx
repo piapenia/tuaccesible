@@ -122,8 +122,8 @@ export default function Services() {
       </Seccion>
       <Seccion numero="06" titulo="How we audit web accessibility" id="how-we-audit">
         <div className="prose">
-          <p>We combine automated tools with manual review. Today we test with these screen readers: NVDA, JAWS and Narrator on Windows, and TalkBack on Android.</p>
-          <p>We don't test with VoiceOver on iPhone, iPad or Mac yet, because we don't have our own Apple devices. We're working on adding them. If your project needs iOS or macOS testing, tell us when you ask for a quote and we'll tell you what we can cover and from when.</p>
+          <p>We combine automated tools with manual review, using these screen readers: NVDA, JAWS and Narrator on Windows, TalkBack on Android, and VoiceOver on iPhone, iPad and Mac.</p>
+          <p>iOS and macOS testing is scheduled on request: if your project needs it, tell us when you ask for a quote and we'll agree on dates.</p>
           <p>We work from WCAG 2.2 as the common baseline. From there we evaluate against the relevant framework: EN 301 549 and the European Accessibility Act, the EAA, in Europe; ADA and Section 508 in the United States; or the applicable national regulation in Latin America. To make sure which law you have to comply with, check <a href="/en/legal-requirements/">which accessibility law applies to you</a>.</p>
           <p>We don't stop at websites. We audit Android apps, PDF and EPUB documents, desktop software and browser extensions.</p>
           <p>Every report is tailored to whoever receives it. We deliver in the following formats:</p>
