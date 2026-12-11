@@ -16,7 +16,7 @@ export default function Inicio() {
   return (
     <>
       <div className="portada">
-        <h1 className="portada__titulo">Tu producto, marca y sitio, 100 % accesible</h1>
+        <h1 className="portada__titulo">Auditorías de accesibilidad hechas por usuarios de lector de pantalla</h1>
         <p className="lede">Auditorías WCAG y EN 301 549, formación para equipos, y acompañamiento para que la accesibilidad sea parte del proceso desde el principio. Trabajamos con empresas de España, América Latina y Estados Unidos.</p>
         <div className="portada__accion">
           <div className="portada__botones">
