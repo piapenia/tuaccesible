@@ -51,6 +51,7 @@ export default function Normativa() {
         <div className="prose">
           <p>La ley española que traslada el EAA al derecho interno, su transposición, es la <strong>Ley 11/2023</strong>. El régimen sancionador es el del Real Decreto Legislativo 1/2013, la ley general de derechos de las personas con discapacidad, con tres niveles de infracción y multas que van de 301 € a 1.000.000 €.</p>
           <p>El <strong>Real Decreto 193/2023</strong> estipula que se verá complementado por la norma que transponga el EAA, por lo que no lo transpone. Desarrolla el Real Decreto Legislativo 1/2013 y <strong>aplica a cualquiera que ofrezca bienes o servicios al público</strong>.</p>
+          <p>Si tienes una web o una app y vendes a consumidores en España, te cuento qué pide y cómo te ayudo a cumplirla en <a href="/ley-accesibilidad-espana/">la ley de accesibilidad en España</a>.</p>
         </div>
       </Seccion>
       <Seccion numero="03" titulo="Operar en Estados Unidos" id="estados-unidos">
