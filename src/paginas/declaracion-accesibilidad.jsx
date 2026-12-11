@@ -41,10 +41,10 @@ export default function DeclaracionAccesibilidad() {
         <h2 id="preferencias-de-visualizacion">Preferencias de visualización</h2>
         <p>Sin que tengas que hacer nada, el sitio sigue el modo oscuro, la opción de más contraste y los temas de contraste de Windows que tengas configurados. Además, en la página de <a href="/preferencias/">preferencias de visualización</a> puedes elegir tema claro u oscuro, más contraste, texto más grande o escala de grises solo para este sitio. Es una página común con controles del navegador, no un complemento superpuesto, y lo que elijas se guarda en tu navegador, sin cookies.</p>
         <h2 id="limitaciones-conocidas">Limitaciones conocidas</h2>
-        <p>A la fecha de esta declaración no conocemos ninguna barrera pendiente de nivel AA en este sitio. Sí conviene decir con claridad que no se declara conformidad con todos los criterios AAA: el AAA se aplica donde es razonablemente alcanzable, criterio por criterio, y el propio W3C desaconseja exigirlo como política general de un sitio completo.</p>
+        <p>A la fecha de esta declaración no conozco ninguna barrera pendiente de nivel AA en este sitio. Sí conviene decir con claridad que no se declara conformidad con todos los criterios AAA: el AAA se aplica donde es razonablemente alcanzable, criterio por criterio, y el propio W3C desaconseja exigirlo como política general de un sitio completo.</p>
         <p>Este sitio no incrusta video, ni audio, ni contenido de terceros de ningún tipo. Los materiales que se entregan a un cliente dentro de un encargo (informes, grabaciones de sesiones) viajan como archivos y no forman parte de este sitio.</p>
         <h2 id="reportar-un-problema">Reportar un problema</h2>
-        <p>Si encuentras una barrera de accesibilidad en este sitio, escríbenos a <EnlaceCorreo />. Como consultora de accesibilidad, un reporte tuyo sobre nuestro propio sitio se atiende con prioridad.</p>
+        <p>Si encuentras una barrera de accesibilidad en este sitio, escríbeme a <EnlaceCorreo />. Como me dedico a la accesibilidad, un reporte tuyo sobre mi propio sitio lo atiendo con prioridad.</p>
         <h2 id="fecha">Fecha</h2>
         <p>Declaración publicada en agosto de 2026. Es un documento vivo: se actualiza con cada revisión real del sitio, no en una fecha fija predeterminada.</p>
       </div>

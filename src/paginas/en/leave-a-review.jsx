@@ -15,12 +15,12 @@ export default function LeaveAReview() {
   return (
     <>
       <h1>Leave a review</h1>
-      <p className="lede">If we've worked together, a few lines from you do more for the next client than anything we can say about ourselves. We read every review and check it before we publish it, and nothing goes up without your permission.</p>
+      <p className="lede">If we've worked together, a few lines from you do more for the next client than anything I can say about myself. I read every review and check it before I publish it, and nothing goes up without your permission.</p>
       <FormularioWeb3Forms idioma="en" asunto="New review from tuaccesible.com" confirmacion="/en/thanks-for-your-review/">
         <Campo etiqueta="The name or initials you want shown (required)">
           <input type="text" id="display-name" name="display_name" required />
         </Campo>
-        <Campo etiqueta="Which service did we do for you? (required)">
+        <Campo etiqueta="Which service did I do for you? (required)">
           <select id="service" name="service" required>
             <option value="">Choose one</option>
             <option value="Express audit">Express audit</option>
@@ -38,7 +38,7 @@ export default function LeaveAReview() {
             <option value="Poor">Poor</option>
           </select>
         </Campo>
-        <Campo etiqueta="Would you recommend us?">
+        <Campo etiqueta="Would you recommend me?">
           <select id="recommend" name="would_recommend">
             <option value="">Choose one</option>
             <option value="Yes, without hesitation">Yes, without hesitation</option>
@@ -53,8 +53,8 @@ export default function LeaveAReview() {
           <input type="checkbox" id="consent" name="consent_publicacion" value="Yes" required />
         </Campo>
         <ProteccionDeDatos>
-          <p><strong>The short version.</strong> We use what you write here to publish your review, only with your permission and only after we've read it.</p>
-          <p>The form is handled by Web3Forms, our data processor, whose servers are in the United States. You can withdraw your permission or ask us to take the review down at any time at <EnlaceCorreo />. The full details are in our <a href="/en/privacy/">privacy policy</a>.</p>
+          <p><strong>The short version.</strong> I use what you write here to publish your review, only with your permission and only after I've read it.</p>
+          <p>The form is handled by Web3Forms, my data processor, whose servers are in the United States. You can withdraw your permission or ask me to take the review down at any time at <EnlaceCorreo />. The full details are in the <a href="/en/privacy/">privacy policy</a>.</p>
         </ProteccionDeDatos>
         <Boton tipo="submit">Submit review</Boton>
       </FormularioWeb3Forms>

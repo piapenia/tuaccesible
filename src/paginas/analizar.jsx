@@ -23,7 +23,7 @@ export default function Analizar() {
     <>
       <h1>Analiza una página de tu sitio</h1>
       <p className="lede">
-        Una prueba automática de accesibilidad, una entrevista breve sobre tu sitio y un informe en PDF con lo que encontramos. Sin crear una cuenta.
+        Una prueba automática de accesibilidad, una entrevista breve sobre tu sitio y un informe en PDF con los resultados. Sin crear una cuenta.
       </p>
       {api.configurado ? (
         <>
@@ -39,13 +39,13 @@ export default function Analizar() {
         </Aviso>
       )}
 
-      <Seccion numero="01" titulo="Qué guardamos y por cuánto tiempo">
+      <Seccion numero="01" titulo="Qué guardo y por cuánto tiempo">
         <div className="prose">
           <ul>
             <li>La dirección de la página que analizas, sin parámetros ni fragmento, y la fecha del análisis.</li>
-            <li>Si nos das tu opinión o pides una reunión, también el puntaje, el comentario y el pedido.</li>
+            <li>Si me das tu opinión o pides una reunión, también el puntaje, el comentario y el pedido.</li>
             <li>Los resultados de la prueba y la conversación de la entrevista quedan en memoria durante una hora, para armar el informe, y después se borran.</li>
-            <li>No te pedimos nombre ni correo.</li>
+            <li>No te pido nombre ni correo.</li>
           </ul>
         </div>
       </Seccion>
@@ -60,7 +60,7 @@ export default function Analizar() {
             </li>
             <li>Las preguntas de la entrevista y las explicaciones del informe las escribe un modelo de lenguaje, que puede equivocarse.</li>
             <li>
-              El informe no reemplaza una auditoría. Si necesitas una, mira nuestros <a href="/servicios/">servicios</a>.
+              El informe no reemplaza una auditoría. Si necesitas una, mira mis <a href="/servicios/">servicios</a>.
             </li>
           </ul>
         </div>

@@ -12,9 +12,9 @@ export default function ThanksForYourReview() {
   return (
     <>
       <h1>Thank you for your review</h1>
-      <p className="lede">We have received it and will check it before publishing it in <a href="/en/success-stories/">Success stories</a>.</p>
+      <p className="lede">I've received it and will check it before publishing it in <a href="/en/success-stories/">Success stories</a>.</p>
       <div className="prose">
-        <p>If you'd like to change anything or withdraw your permission, email us at <EnlaceCorreo />.</p>
+        <p>If you'd like to change anything or withdraw your permission, email me at <EnlaceCorreo />.</p>
       </div>
     </>
   );

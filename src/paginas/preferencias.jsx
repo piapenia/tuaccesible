@@ -28,7 +28,7 @@ export default function Preferencias() {
         <p>La opción de esta página quita el color solo de este sitio. Si te resulta más cómodo así en todas partes, Windows y macOS tienen filtros de color que lo aplican a toda la pantalla: en Windows están en Configuración, Accesibilidad, Filtros de color; en macOS, en Ajustes del Sistema, Accesibilidad, Pantalla.</p>
         <h2 id="daltonismo">Por qué no hay un filtro para daltonismo</h2>
         <p>Porque en este sitio el color nunca es lo único que lleva información. Los enlaces del texto van subrayados, la página actual del menú va además en negrita, los errores y los estados se dicen con palabras, y el texto tiene un contraste de 7 a 1 como mínimo. Un filtro que cambie los colores no agregaría información y podría bajar ese contraste.</p>
-        <p>Si encuentras algo que solo se distingue por el color, escríbenos a <EnlaceCorreo /> y lo corregimos.</p>
+        <p>Si encuentras algo que solo se distingue por el color, escríbeme a <EnlaceCorreo /> y lo corrijo.</p>
         <h2 id="que-se-guarda">Qué se guarda</h2>
         <p>Lo que elijas se guarda en el almacenamiento local de tu navegador, no en una cookie, y no sale de tu equipo. Se borra con el botón que vuelve a los ajustes del sistema o desde las opciones de tu navegador. Los detalles están en la <a href="/privacidad/#en-tu-navegador">política de privacidad</a>.</p>
       </div>

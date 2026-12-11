@@ -2,7 +2,7 @@ import { sitio } from "../sitio.js";
 
 /* EnlaceCorreo: el enlace al correo de contacto, escrito en un solo lugar.
 
-     <p>Escribenos a <EnlaceCorreo />.</p>
+     <p>Escribeme a <EnlaceCorreo />.</p>
 
    Dibuja <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>
    con la direccion de src/sitio.js. Si el correo cambia, se cambia ahi y

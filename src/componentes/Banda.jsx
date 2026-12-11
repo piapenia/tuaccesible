@@ -2,7 +2,7 @@
    invitacion a escribir.
 
      <Banda titulo="Empezar no cuesta nada">
-       <p>Cuentanos que producto tienes que auditar...</p>
+       <p>Cuentame que producto tienes que auditar...</p>
        <p><a href="/contactanos/">Escribir a tuaccesible</a> o ver el ...</p>
      </Banda>
 

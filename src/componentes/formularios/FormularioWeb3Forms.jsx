@@ -49,7 +49,7 @@ const destino = "https://api.web3forms.com/submit";
 /* Clave de acceso de Web3Forms. Va a la vista en el HTML a proposito: esta
    pensada para eso, es publica por diseno y no es un secreto filtrado (lo
    explica SEGURIDAD.md). Lo que si permite es que cualquiera la use para
-   mandar mensajes a nuestro buzon. Hoy eso lo frena la trampa antispam; si
+   mandar mensajes a mi buzon. Hoy eso lo frena la trampa antispam; si
    algun dia llega spam de verdad, la respuesta es la restriccion por
    dominio del plan pago de Web3Forms, no un captcha: un captcha visual
    seria una barrera de accesibilidad justo en el formulario de contacto de

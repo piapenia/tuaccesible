@@ -27,7 +27,7 @@ export default function Inicio() {
         </div>
         <div className="portada__autora">
           <img className="portrait portrait--portada" src="/img/maria-pia.jpg" width="600" height="600" alt="Foto de María Pía Peña Foissac" />
-          <p className="portada__nota">Soy María Pía Peña Foissac. Dirijo tuaccesible y hago las auditorías con lector de pantalla, que uso todos los días desde hace más de trece años. Cuando un proyecto lo necesita, sumo testers de mi red de colaboradores.</p>
+          <p className="portada__nota">Soy María Pía Peña Foissac. Dirijo tuaccesible y hago las auditorías con lector de pantalla, que uso todos los días desde hace más de trece años. Cuando un proyecto lo necesita, sumo a mi red de testers, desarrolladores y profesionales de la accesibilidad.</p>
         </div>
         <Credenciales>
           <Credencial valor="Desde 2021">Auditorías profesionales de sitios web, aplicaciones, documentos y software</Credencial>

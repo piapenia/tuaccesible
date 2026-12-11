@@ -41,12 +41,12 @@ export default function AccessibilityStatement() {
         <h2 id="display-preferences">Display preferences</h2>
         <p>Without you having to do anything, the site follows the dark mode, more-contrast and Windows contrast theme settings you already have. On top of that, the <a href="/en/preferences/">display preferences</a> page lets you choose a light or dark theme, more contrast, larger text or grayscale for this site only. It's an ordinary page with your browser's own controls, not an overlay, and your choice is saved in your browser, with no cookies.</p>
         <h2 id="known-limitations">Known limitations</h2>
-        <p>As of today, we know of no unresolved Level AA barrier on this site. And to be clear about what we don't claim: we don't claim conformance with every AAA criterion. Level AAA is applied where it's reasonably achievable, criterion by criterion. The W3C itself advises against requiring full AAA across a whole site, and we agree.</p>
-        <p>This site embeds no video, no audio, and no third-party content of any kind. Anything we deliver to a client during an engagement, reports and session recordings included, goes out as files and isn't part of this site.</p>
+        <p>As of today, I know of no unresolved Level AA barrier on this site. And to be clear about what I don't claim: I don't claim conformance with every AAA criterion. Level AAA is applied where it's reasonably achievable, criterion by criterion. The W3C itself advises against requiring full AAA across a whole site, and I agree.</p>
+        <p>This site embeds no video, no audio, and no third-party content of any kind. Anything I deliver to a client during an engagement, reports and session recordings included, goes out as files and isn't part of this site.</p>
         <h2 id="report-a-problem">Report a problem</h2>
-        <p>Found an accessibility barrier on this site? Email <EnlaceCorreo />. We're an accessibility consulting firm, so a barrier report about our own site goes straight to the front of the queue, and you'll hear back within two business days.</p>
+        <p>Found an accessibility barrier on this site? Email <EnlaceCorreo />. Accessibility is my work, so a barrier report about my own site goes straight to the front of the queue, and you'll hear back within two business days.</p>
         <h2 id="date">Date</h2>
-        <p>Published August 19, 2026. This is a living document: we update it after every real review of the site, not on a fixed calendar date.</p>
+        <p>Published August 19, 2026. This is a living document: I update it after every real review of the site, not on a fixed calendar date.</p>
       </div>
     </>
   );

@@ -6,8 +6,8 @@ import { Indice } from "../../componentes/Indice.jsx";
 
 export const pagina = {
   idioma: "en",
-  titulo: "Our auditors",
-  descripcion: "María Pía Peña Foissac, lead accessibility auditor. More than thirteen years using a screen reader. Certifications, tools and track record.",
+  titulo: "About me",
+  descripcion: "María Pía Peña Foissac, accessibility auditor. I've used a screen reader for more than thirteen years. Certifications, tools and track record.",
   rutaAlternativa: "/nuestros-auditores/",
 };
 
@@ -29,8 +29,8 @@ export default function OurAuditors({ ruta }) {
   };
   return (
     <>
-      <h1>Our auditors</h1>
-      <p className="lede">María Pía Peña Foissac, lead auditor.</p>
+      <h1>About me</h1>
+      <p className="lede">María Pía Peña Foissac, accessibility auditor and head of tuaccesible.</p>
       <Indice
         idioma="en"
         entradas={[
@@ -71,7 +71,7 @@ export default function OurAuditors({ ruta }) {
       <Seccion numero="04" titulo="Your report goes through two readings" id="two-readings">
         <div className="prose">
           <DatosEstructurados datos={persona} />
-          <p>I do the auditing. I don't get the last word on the report. Before it goes out, another person at tuaccesible reads it, checks the prioritization and pushes back on the criteria I applied. The pushback is real: sometimes I drop a finding from critical to high because I can't defend it. That's the point. What reaches your team has already survived an argument.</p>
+          <p>I do the auditing. I don't get the last word on the report. Before it goes out, another person from my network of collaborators reads it, checks the prioritization and pushes back on the criteria I applied. The pushback is real: sometimes I drop a finding from critical to high because I can't defend it. That's the point. What reaches your team has already survived an argument.</p>
         </div>
       </Seccion>
       <Banda titulo="Let's talk">

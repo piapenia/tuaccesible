@@ -23,7 +23,7 @@ import { Boton } from "./Boton.jsx";
 const textos = {
   es: {
     aviso:
-      "Cada cambio se aplica en cuanto eliges una opción y queda guardado en este navegador para todas las páginas del sitio. No usamos cookies para esto.",
+      "Cada cambio se aplica en cuanto eliges una opción y queda guardado en este navegador para todas las páginas del sitio. No se usan cookies para esto.",
     grupos: [
       ["tema", "Tema", [["sistema", "Según el sistema"], ["claro", "Claro"], ["oscuro", "Oscuro"]]],
       ["contraste", "Contraste", [["sistema", "Según el sistema"], ["mas", "Más contraste"]]],

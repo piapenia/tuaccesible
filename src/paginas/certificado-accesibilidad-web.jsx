@@ -13,7 +13,7 @@ export default function CertificadoAccesibilidadWeb() {
   return (
     <>
       <h1>Certificado de accesibilidad web</h1>
-      <p className="lede">Es de las cosas que más nos preguntan. La respuesta corta: certificados hay varios, ninguno es obligatorio, y ninguno es exactamente lo que la ley te pide.</p>
+      <p className="lede">Es de las cosas que más me preguntan. La respuesta corta: certificados hay varios, ninguno es obligatorio, y ninguno es exactamente lo que la ley te pide.</p>
       <Indice
         idioma="es"
         entradas={[
@@ -21,13 +21,13 @@ export default function CertificadoAccesibilidadWeb() {
           ["los-certificados-que-se-venden", "Entonces, ¿los certificados que se venden no valen?"],
           ["una-evaluacion-que-aguanta", "Cómo es una evaluación que aguanta una revisión"],
           ["que-documento-necesitas", "Qué documento necesitas según dónde vendas"],
-          ["que-entregamos", "Qué entregamos nosotros"],
+          ["que-entregamos", "Qué entrego yo"],
         ]}
       />
       <Seccion numero="01" titulo="Lo que la ley te pide no se llama certificado" id="no-se-llama-certificado">
         <div className="prose">
           <p>La normativa europea de accesibilidad no crea ningún organismo que certifique sitios web, ni un sello oficial que haya que exhibir. Lo que exige es dos cosas: que tu producto cumpla, y que lo declares. El documento con nombre propio es la <strong>declaración de accesibilidad</strong>, no un certificado.</p>
-          <p>Esa declaración dice en qué grado cumple tu sitio, con qué norma se evaluó, qué partes no cumplen todavía y por qué, y cómo puede alguien reclamar si se encuentra una barrera. Si quieres saber qué marco te aplica a ti y desde cuándo, lo explicamos en <a href="/normativa-legal/">qué ley de accesibilidad te obliga</a>.</p>
+          <p>Esa declaración dice en qué grado cumple tu sitio, con qué norma se evaluó, qué partes no cumplen todavía y por qué, y cómo puede alguien reclamar si se encuentra una barrera. Si quieres saber qué marco te aplica a ti y desde cuándo, lo explico en <a href="/normativa-legal/">qué ley de accesibilidad te obliga</a>.</p>
         </div>
       </Seccion>
       <Seccion numero="02" titulo="Entonces, ¿los certificados que se venden no valen?" id="los-certificados-que-se-venden">
@@ -40,7 +40,7 @@ export default function CertificadoAccesibilidadWeb() {
       <Seccion numero="03" titulo="Cómo es una evaluación que aguanta una revisión" id="una-evaluacion-que-aguanta">
         <div className="prose">
           <p>Hay una metodología publicada por el W3C para esto, la WCAG-EM. Define cómo elegir qué páginas se evalúan, cómo registrar cada criterio y cómo expresar el resultado, de modo que otra persona pueda repetir la evaluación y llegar a lo mismo. Es el estándar que se espera de un informe serio.</p>
-          <p>La WCAG-EM trabaja sobre una muestra estructurada del sitio. En una auditoría de sitio de tuaccesible vamos más allá: revisamos página por página y enlace por enlace, no una muestra. La razón es simple: la muestra sirve para estimar el estado de un sitio; el sitio entero sirve para respaldar una declaración sin huecos.</p>
+          <p>La WCAG-EM trabaja sobre una muestra estructurada del sitio. En una auditoría de sitio voy más allá: reviso página por página y enlace por enlace, no una muestra. La razón es simple: la muestra sirve para estimar el estado de un sitio; el sitio entero sirve para respaldar una declaración sin huecos.</p>
         </div>
       </Seccion>
       <Seccion numero="04" titulo="Qué documento necesitas según dónde vendas" id="que-documento-necesitas">
@@ -52,9 +52,9 @@ export default function CertificadoAccesibilidadWeb() {
           </ul>
         </div>
       </Seccion>
-      <Seccion numero="05" titulo="Qué entregamos nosotros" id="que-entregamos">
+      <Seccion numero="05" titulo="Qué entrego yo" id="que-entregamos">
         <div className="prose">
-          <p>No emitimos sellos. Entregamos la evaluación que hace falta para sostener cualquiera de esos documentos, y los documentos mismos:</p>
+          <p>No emito sellos. Entrego la evaluación que hace falta para sostener cualquiera de esos documentos, y los documentos mismos:</p>
           <ul>
             <li>Auditoría contra WCAG 2.2, nivel AA como mínimo, con la tabla de criterios uno por uno.</li>
             <li>La declaración de accesibilidad redactada, lista para publicar.</li>
@@ -64,7 +64,7 @@ export default function CertificadoAccesibilidadWeb() {
         </div>
       </Seccion>
       <Banda titulo="Empezar no cuesta nada">
-        <p>Cuéntanos qué producto tienes que auditar y en qué plazo. Te decimos qué documento necesitas de verdad para tu caso, aunque no termines contratando nada.</p>
+        <p>Cuéntame qué producto tienes que auditar y en qué plazo. Te digo qué documento necesitas de verdad para tu caso, aunque no termines contratando nada.</p>
         <p><a href="/contactanos/">Escribir a tuaccesible</a> o ver el <a href="/servicios/">detalle de servicios</a>.</p>
       </Banda>
     </>
