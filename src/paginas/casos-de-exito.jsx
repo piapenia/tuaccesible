@@ -5,7 +5,7 @@ import { Banda } from "../componentes/Banda.jsx";
 export const pagina = {
   idioma: "es",
   titulo: "Casos y prueba de trabajo",
-  descripcion: "Qué auditamos, qué entregamos y cómo puedes comprobarlo tú. Sin nombres de clientes, porque no publicamos ninguno sin autorización expresa.",
+  descripcion: "Qué audité, qué entregué y cómo puedes comprobarlo tú. Sin nombres de clientes, porque no publico ninguno sin autorización expresa.",
   rutaAlternativa: "/en/success-stories/",
 };
 
@@ -13,11 +13,11 @@ export default function Testimonios() {
   return (
     <>
       <h1>Casos y prueba de trabajo</h1>
-      <p className="lede">No publicamos el nombre de ningún cliente sin su autorización expresa.</p>
-      <p>En caso de no contar con ella, nos limitamos a contar nuestro trabajo.</p>
+      <p className="lede">No publico el nombre de ningún cliente sin su autorización expresa.</p>
+      <p>Si no la tengo, me limito a contar el trabajo.</p>
       <Seccion numero="01" titulo="Un trabajo reciente">
         <div className="prose">
-          <p>Auditoría integral de un producto web y de su extensión de navegador, en entornos web y Windows 11. Evaluación manual con NVDA y navegación por teclado contra WCAG 2.2 nivel AA, EN 301 549 y la Ley Europea de Accesibilidad. La hicieron dos personas del equipo.</p>
+          <p>Auditoría integral de un producto web y de su extensión de navegador, en entornos web y Windows 11. Evaluación manual con NVDA y navegación por teclado contra WCAG 2.2 nivel AA, EN 301 549 y la Ley Europea de Accesibilidad. La hice junto con otra persona de mi red de colaboradores.</p>
           <p>El hallazgo principal no fue una lista larga de problemas distintos: fue el mismo, repetido en pantalla tras pantalla, en un componente reutilizado en todo el producto. Eso cambia por completo el trabajo del cliente, porque no son cien correcciones sino una bien hecha. Contar incidencias habría dado una cifra alarmante y una idea equivocada del esfuerzo real.</p>
           <p>La entrega fue un informe de 29 páginas con las incidencias priorizadas por severidad, recomendaciones de accesibilidad cognitiva y un borrador de declaración de accesibilidad en español e inglés.</p>
         </div>
@@ -37,12 +37,12 @@ export default function Testimonios() {
       </Seccion>
       <Seccion numero="03" titulo="Este sitio también se puede auditar">
         <div className="prose">
-          <p>Es la prueba más fácil de comprobar y no depende de que nos creas: recorre esta web con el teclado, con un lector de pantalla o con el zoom al 400 % y comprueba por cuenta propia. Nuestra <a href="/declaracion-accesibilidad/">declaración de accesibilidad</a> informa qué cumplimos, cómo lo probamos y qué no declaramos.</p>
+          <p>Es la prueba más fácil de comprobar y no depende de que me creas: recorre esta web con el teclado, con un lector de pantalla o con el zoom al 400 % y comprueba por cuenta propia. La <a href="/declaracion-accesibilidad/">declaración de accesibilidad</a> del sitio informa qué cumple, cómo lo probé y qué no declaro.</p>
         </div>
       </Seccion>
       <Seccion numero="04" titulo="Reseñas de clientes">
         <Aviso><strong>Aún no hay reseñas publicadas.</strong> Las reseñas se revisan antes de publicarse y solo aparecen con autorización de quien las escribe.</Aviso>
-        <p>¿Ya has trabajado con tuaccesible? <a href="/dejar-una-resena/">Déjanos tu reseña</a>.</p>
+        <p>¿Ya has trabajado con tuaccesible? <a href="/dejar-una-resena/">Déjame tu reseña</a>.</p>
       </Seccion>
       <Banda>
         <p><a href="/contactanos/">Escribir a tuaccesible</a> o ver el <a href="/servicios/">detalle de servicios</a>.</p>

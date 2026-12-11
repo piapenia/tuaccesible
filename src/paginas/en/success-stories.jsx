@@ -5,7 +5,7 @@ import { Banda } from "../../componentes/Banda.jsx";
 export const pagina = {
   idioma: "en",
   titulo: "Case studies and proof of work",
-  descripcion: "What we audit, what we deliver and how you can check it yourself. No client names, because we don't publish any without express permission.",
+  descripcion: "What I audit, what I deliver and how you can check it yourself. No client names, because I don't publish any without express permission.",
   rutaAlternativa: "/casos-de-exito/",
 };
 
@@ -13,8 +13,8 @@ export default function SuccessStories() {
   return (
     <>
       <h1>Case studies and proof of work</h1>
-      <p className="lede">We don't publish any client's name without their express permission.</p>
-      <p>Without it, we simply describe our work.</p>
+      <p className="lede">I don't publish any client's name without their express permission.</p>
+      <p>Without it, I simply describe the work.</p>
       <Seccion numero="01" titulo="A recent project">
         <div className="prose">
           <p>A full audit of a web product and its browser extension, on web and Windows 11. Manual evaluation with NVDA and keyboard navigation against WCAG 2.2 Level AA, EN 301 549 and the European Accessibility Act. Two members of the team carried it out.</p>
@@ -37,12 +37,12 @@ export default function SuccessStories() {
       </Seccion>
       <Seccion numero="03" titulo="This site can be audited too">
         <div className="prose">
-          <p>It's the easiest proof to check, and it doesn't depend on taking our word for it: go through this site with the keyboard, with a screen reader or at 400% zoom and check for yourself. Our <a href="/en/accessibility-statement/">accessibility statement</a> sets out what we meet, how we tested it and what we don't claim.</p>
+          <p>It's the easiest proof to check, and it doesn't depend on taking my word for it: go through this site with the keyboard, with a screen reader or at 400% zoom and check for yourself. The site's <a href="/en/accessibility-statement/">accessibility statement</a> sets out what it meets, how I tested it and what I don't claim.</p>
         </div>
       </Seccion>
       <Seccion numero="04" titulo="Client reviews">
         <Aviso><strong>No reviews published yet.</strong> Reviews are checked before they're published and only appear with the permission of the person who wrote them.</Aviso>
-        <p>Already worked with tuaccesible? <a href="/en/leave-a-review/">Leave us a review</a>.</p>
+        <p>Already worked with tuaccesible? <a href="/en/leave-a-review/">Leave me a review</a>.</p>
       </Seccion>
       <Banda>
         <p><a href="/en/contact-us/">Write to tuaccesible</a> or see the <a href="/en/services/">full service details</a>.</p>

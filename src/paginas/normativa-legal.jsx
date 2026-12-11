@@ -44,7 +44,7 @@ export default function Normativa() {
             <p><strong>Exención de microempresas:</strong> alcanza solo a las que prestan servicios. Se considera microempresa la que emplea a menos de 10 personas y, además, cumple una de estas dos condiciones: que su facturación anual no supere los 2 millones de euros, o que su balance anual total no supere los 2 millones. Basta con una de las dos. Quien fabrica o distribuye productos cubiertos no está exento, aunque sea microempresa.</p>
             <p><strong>Lo que la ley sí te concede.</strong> Puedes seguir usando hasta el 28 de junio de 2030 los productos que ya utilizabas legalmente antes del 28 de junio de 2025. Los contratos firmados antes de esa fecha siguen hasta expirar, con un máximo de cinco años. Y existe la excepción de carga desproporcionada, que hay que documentar y revisar cada cinco años. No es una puerta abierta, pero es una puerta.</p>
           </Desplegable>
-          <p>El EAA obliga a marcado CE y declaración de conformidad para los <strong>productos</strong> cubiertos. Para los <strong>servicios</strong> no existe ningún certificado oficial. Lo explicamos en <a href="/certificado-accesibilidad-web/">qué certificados de accesibilidad web existen</a>.</p>
+          <p>El EAA obliga a marcado CE y declaración de conformidad para los <strong>productos</strong> cubiertos. Para los <strong>servicios</strong> no existe ningún certificado oficial. Lo explico en <a href="/certificado-accesibilidad-web/">qué certificados de accesibilidad web existen</a>.</p>
         </div>
       </Seccion>
       <Seccion numero="02" titulo="Operar en España" id="espana">
@@ -70,7 +70,7 @@ export default function Normativa() {
       <Seccion numero="04" titulo="Trabajando con el Estado argentino" id="argentina">
         <div className="prose">
           <p>Aplica la <strong>Ley 26.653</strong>, de accesibilidad de la información en las páginas web, vigente desde 2010. Los estándares técnicos los fija la Oficina Nacional de Tecnologías de la Información (ONTI).</p>
-          <p><strong>No suele aplicar a la empresa privada argentina en general.</strong> Preferimos informarlo antes de consultar a un abogado.</p>
+          <p><strong>No suele aplicar a la empresa privada argentina en general.</strong> Prefiero aclararlo antes de que consultes a un abogado.</p>
           <Desplegable resumen="A quién obliga exactamente">
             <ul>
               <li>El Estado nacional, sus organismos descentralizados y autárquicos.</li>
@@ -84,11 +84,11 @@ export default function Normativa() {
         </div>
       </Seccion>
       <Banda titulo="Qué normativa me aplica">
-        <p>Cuéntanos qué vendes y en qué mercados. Te informamos qué marco te alcanza y desde cuándo, sin cargo ni compromiso de contratación.</p>
+        <p>Cuéntame qué vendes y en qué mercados. Te digo qué marco te alcanza y desde cuándo, sin cargo ni compromiso de contratación.</p>
         <p><a href="/contactanos/">Consultar qué normativa me aplica</a> o ver el <a href="/servicios/">detalle de servicios</a>.</p>
         <p>En caso de que te soliciten un certificado, consulta <a href="/certificado-accesibilidad-web/">qué certificados de accesibilidad web existen</a>.</p>
       </Banda>
-      <p><small>Esta página brinda orientación general sobre el estado de la normativa, no asesoramiento jurídico. Para una interpretación vinculante sobre un caso en particular, recomendamos ampliamente consultar con un profesional.</small></p>
+      <p><small>Esta página brinda orientación general sobre el estado de la normativa, no asesoramiento jurídico. Para una interpretación vinculante sobre un caso en particular, recomiendo consultar con un profesional.</small></p>
     </>
   );
 }

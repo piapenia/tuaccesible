@@ -28,9 +28,9 @@ export default function Preferences() {
         <p>The option on this page removes color from this site only. If you find it more comfortable everywhere, Windows and macOS have color filters that apply it to the whole screen: on Windows, under Settings, Accessibility, Color filters; on macOS, under System Settings, Accessibility, Display.</p>
         <h2 id="color-blindness">Why there's no color-blindness filter</h2>
         <p>Because on this site, color is never the only way information is shown. Links in the text are underlined, the current page in the menu is also in bold, errors and statuses are spelled out in words, and text contrast is at least 7 to 1. A filter that shifts colors wouldn't add any information, and it could lower that contrast.</p>
-        <p>If you find something that can only be told apart by color, email us at <EnlaceCorreo /> and we'll fix it.</p>
+        <p>If you find something that can only be told apart by color, email me at <EnlaceCorreo /> and I'll fix it.</p>
         <h2 id="what-is-saved">What gets saved</h2>
-        <p>Your choice is saved in your browser's local storage, not in a cookie, and it never leaves your device. The button that goes back to your system settings deletes it, and so does clearing your browser data. The details are in our <a href="/en/privacy/#in-your-browser">privacy policy</a>.</p>
+        <p>Your choice is saved in your browser's local storage, not in a cookie, and it never leaves your device. The button that goes back to your system settings deletes it, and so does clearing your browser data. The details are in the <a href="/en/privacy/#in-your-browser">privacy policy</a>.</p>
       </div>
     </>
   );

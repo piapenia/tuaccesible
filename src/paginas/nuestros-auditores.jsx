@@ -4,16 +4,16 @@ import { Indice } from "../componentes/Indice.jsx";
 
 export const pagina = {
   idioma: "es",
-  titulo: "Nuestros auditores",
-  descripcion: "María Pía Peña Foissac, auditora de accesibilidad. Usa un lector de pantalla desde hace más de trece años. Certificaciones, herramientas y trayectoria.",
+  titulo: "Quién soy",
+  descripcion: "María Pía Peña Foissac, auditora de accesibilidad. Uso un lector de pantalla desde hace más de trece años. Certificaciones, herramientas y trayectoria.",
   rutaAlternativa: "/en/our-auditors/",
 };
 
 export default function Equipo() {
   return (
     <>
-      <h1>Nuestros auditores</h1>
-      <p className="lede">María Pía Peña Foissac, auditora jefe.</p>
+      <h1>Quién soy</h1>
+      <p className="lede">María Pía Peña Foissac, auditora de accesibilidad y responsable de tuaccesible.</p>
       <Indice
         idioma="es"
         entradas={[
@@ -53,7 +53,7 @@ export default function Equipo() {
       </Seccion>
       <Seccion numero="04" titulo="Tu informe pasa por dos lecturas" id="dos-lecturas">
         <div className="prose">
-          <p>Audito yo. El informe, no. Antes de salir lo lee otra persona de tuaccesible, que revisa la priorización y discute los criterios que apliqué. Discutimos de verdad: a veces bajo una incidencia de crítica a alta porque no consigo defenderla. Ese es el punto. Lo que llega a tu equipo ya sobrevivió a una discusión interna.</p>
+          <p>Audito yo. El informe, no. Antes de salir lo lee otra persona de mi red de colaboradores, que revisa la priorización y discute los criterios que apliqué. Discutimos de verdad: a veces bajo una incidencia de crítica a alta porque no consigo defenderla. Ese es el punto. Lo que llega a tu equipo ya sobrevivió a una discusión interna.</p>
         </div>
       </Seccion>
       <Banda titulo="Hablemos">

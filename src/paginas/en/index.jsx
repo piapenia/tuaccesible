@@ -27,7 +27,7 @@ export default function Home() {
         </div>
         <div className="portada__autora">
           <img className="portrait portrait--portada" src="/img/maria-pia.jpg" width="600" height="600" alt="Photo of María Pía Peña Foissac" />
-          <p className="portada__nota">I'm María Pía Peña Foissac. I run tuaccesible and do the audits with a screen reader, which I've used every day for more than thirteen years. When a project needs it, I bring in testers from my network of collaborators.</p>
+          <p className="portada__nota">I'm María Pía Peña Foissac. I run tuaccesible and do the audits with a screen reader, which I've used every day for more than thirteen years. When a project needs it, I bring in people from my network of testers, developers and accessibility professionals.</p>
         </div>
         <Credenciales>
           <Credencial valor="Since 2021">Professional audits of websites, apps, documents and software</Credencial>

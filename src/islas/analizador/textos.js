@@ -8,7 +8,7 @@
    la isla nunca muestra lo que dice el servidor. */
 
 const es = {
-  respaldo: "El servicio se está cargando. Necesita JavaScript: si este texto no cambia en unos segundos, escríbenos desde la",
+  respaldo: "El servicio se está cargando. Necesita JavaScript: si este texto no cambia en unos segundos, escríbeme desde la",
   respaldoEnlace: "página de contacto",
   contacto: "/contactanos/",
 
@@ -25,7 +25,7 @@ const es = {
 
   direccion: {
     titulo: "Dirección de la página",
-    intro: "Analizamos una sola página por vez. Puede ser la portada o la que más te preocupe.",
+    intro: "El análisis revisa una sola página por vez. Puede ser la portada o la que más te preocupe.",
     etiqueta: "Dirección de la página (obligatoria)",
     ayuda: "Por ejemplo, misitio.com o https://misitio.com/tienda.",
     enviar: "Analizar",
@@ -83,13 +83,13 @@ const es = {
     informeTexto: "El informe junta los resultados de la prueba y lo que contaste en la entrevista. Está disponible durante una hora.",
     descargar: "Descargar el informe en PDF",
     reunion: "Reunión",
-    reunionTexto: "Si quieres repasar los resultados con nosotros en una videollamada, avísanos.",
+    reunionTexto: "Si quieres repasar los resultados conmigo en una videollamada, avísame.",
     pedirReunion: "Quiero una reunión",
     pidiendoReunion: "Enviando el pedido…",
-    reunionAnotada: "Anotamos tu pedido de reunión.",
+    reunionAnotada: "Anoté tu pedido de reunión.",
     agenda: "Elige el día y el horario en la agenda",
     agendaPestana: "(se abre en otra pestaña)",
-    sinAgenda: "La agenda en línea todavía no está lista. Para elegir el día, escríbenos desde la",
+    sinAgenda: "La agenda en línea todavía no está lista. Para elegir el día, escríbeme desde la",
     sinAgendaEnlace: "página de contacto",
     sinAgendaCierre: "y menciona la página que analizaste.",
     opinion: "Tu opinión",
@@ -99,17 +99,17 @@ const es = {
     ayudaComentario: (maximo) => `Hasta ${maximo} caracteres. No escribas datos personales.`,
     enviarOpinion: "Enviar opinión",
     enviandoOpinion: "Enviando…",
-    gracias: "Gracias por tu opinión. Nos ayuda a mejorar el servicio.",
+    gracias: "Gracias por tu opinión. Me ayuda a mejorar el servicio.",
     otra: "Analizar otra dirección",
   },
 
   errores: {
     "no-configurado": "El servicio todavía no está disponible en este sitio.",
-    "sin-conexion": "No pudimos conectarnos con el servicio. Revisa tu conexión y vuelve a intentarlo en unos minutos.",
+    "sin-conexion": "No se pudo conectar con el servicio. Revisa tu conexión y vuelve a intentarlo en unos minutos.",
     "tiempo-agotado": "El servicio tardó demasiado en responder. Vuelve a intentarlo en unos minutos.",
-    "respuesta-invalida": "El servicio respondió algo que no esperábamos. Vuelve a intentarlo, y si se repite, escríbenos.",
+    "respuesta-invalida": "El servicio respondió algo inesperado. Vuelve a intentarlo, y si se repite, escríbeme.",
     "url-invalida": "Escribe la dirección de una página web, por ejemplo misitio.com o https://misitio.com/tienda.",
-    "sitio-inaccesible": "No pudimos abrir esa página para analizarla. Revisa que la dirección esté bien escrita y que el sitio esté publicado.",
+    "sitio-inaccesible": "No se pudo abrir esa página para analizarla. Revisa que la dirección esté bien escrita y que el sitio esté publicado.",
     "puntaje-invalido": "Elige un puntaje del 1 al 10.",
     "comentario-invalido": (maximo) => `El comentario puede tener hasta ${maximo} caracteres.`,
     "mensaje-invalido": (maximo) => `Escribe tu respuesta, de hasta ${maximo} caracteres.`,
@@ -123,7 +123,7 @@ const es = {
 };
 
 const en = {
-  respaldo: "The service is loading. It needs JavaScript: if this text doesn't change in a few seconds, write to us from the",
+  respaldo: "The service is loading. It needs JavaScript: if this text doesn't change in a few seconds, write to me from the",
   respaldoEnlace: "contact page",
   contacto: "/en/contact-us/",
 
@@ -140,7 +140,7 @@ const en = {
 
   direccion: {
     titulo: "Page address",
-    intro: "We analyze one page at a time. It can be your home page or the one you're most concerned about.",
+    intro: "The analysis covers one page at a time. It can be your home page or the one you're most concerned about.",
     etiqueta: "Page address (required)",
     ayuda: "For example, mysite.com or https://mysite.com/shop.",
     enviar: "Analyze",
@@ -194,16 +194,16 @@ const en = {
   final: {
     titulo: "Report and feedback",
     informe: "PDF report",
-    informeTexto: "The report brings together the test results and what you told us in the interview. It's available for one hour.",
+    informeTexto: "The report brings together the test results and what you said in the interview. It's available for one hour.",
     descargar: "Download the PDF report",
     reunion: "Meeting",
-    reunionTexto: "If you'd like to go over the results with us on a video call, let us know.",
+    reunionTexto: "If you'd like to go over the results with me on a video call, let me know.",
     pedirReunion: "I'd like a meeting",
     pidiendoReunion: "Sending the request…",
-    reunionAnotada: "We've noted your meeting request.",
-    agenda: "Choose a day and time in our calendar",
+    reunionAnotada: "I've noted your meeting request.",
+    agenda: "Choose a day and time in my calendar",
     agendaPestana: "(opens in a new tab)",
-    sinAgenda: "Our online calendar isn't ready yet. To choose a day, write to us from the",
+    sinAgenda: "My online calendar isn't ready yet. To choose a day, write to me from the",
     sinAgendaEnlace: "contact page",
     sinAgendaCierre: "and mention the page you analyzed.",
     opinion: "Your feedback",
@@ -213,17 +213,17 @@ const en = {
     ayudaComentario: (maximo) => `Up to ${maximo} characters. Don't include personal data.`,
     enviarOpinion: "Send feedback",
     enviandoOpinion: "Sending…",
-    gracias: "Thank you for your feedback. It helps us improve the service.",
+    gracias: "Thank you for your feedback. It helps me improve the service.",
     otra: "Analyze another address",
   },
 
   errores: {
     "no-configurado": "The service isn't available on this site yet.",
-    "sin-conexion": "We couldn't connect to the service. Check your connection and try again in a few minutes.",
+    "sin-conexion": "Couldn't connect to the service. Check your connection and try again in a few minutes.",
     "tiempo-agotado": "The service took too long to respond. Try again in a few minutes.",
-    "respuesta-invalida": "The service sent a response we didn't expect. Try again, and if it happens again, write to us.",
+    "respuesta-invalida": "The service sent an unexpected response. Try again, and if it happens again, write to me.",
     "url-invalida": "Enter the address of a web page, for example mysite.com or https://mysite.com/shop.",
-    "sitio-inaccesible": "We couldn't open that page to analyze it. Check that the address is spelled correctly and that the site is online.",
+    "sitio-inaccesible": "Couldn't open that page to analyze it. Check that the address is spelled correctly and that the site is online.",
     "puntaje-invalido": "Choose a score from 1 to 10.",
     "comentario-invalido": (maximo) => `The comment can be up to ${maximo} characters long.`,
     "mensaje-invalido": (maximo) => `Write your answer, up to ${maximo} characters long.`,
@@ -231,7 +231,7 @@ const en = {
     "datos-invalidos": "Something went wrong while sending the data. Try again.",
     "no-encontrada": "This session no longer exists: results are kept for one hour. Analyze the address again.",
     "demasiados-pedidos": "You've made many requests in a row. Wait a few minutes and try again.",
-    "limite-entrevista": "You've reached the message limit for this interview. You can continue to the report with what you've already told us.",
+    "limite-entrevista": "You've reached the message limit for this interview. You can continue to the report with what you've already said.",
     servidor: "The service ran into a problem. Try again in a few minutes.",
   },
 };

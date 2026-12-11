@@ -9,7 +9,7 @@ import { Icono } from "./Icono.jsx";
    aria-describedby, para que el lector de pantalla lea la ayuda y el error
    al entrar al campo, y aria-invalid cuando hay error.
 
-     <Campo etiqueta="Correo (obligatorio)" ayuda="Te respondemos a esta direccion.">
+     <Campo etiqueta="Correo (obligatorio)" ayuda="Te respondo a esta direccion.">
        <input type="email" id="email" name="email" autoComplete="email" required />
      </Campo>
 

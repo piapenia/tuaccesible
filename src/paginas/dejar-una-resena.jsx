@@ -38,7 +38,7 @@ export default function DejarUnaResena() {
             <option value="Mala">Mala</option>
           </select>
         </Campo>
-        <Campo etiqueta="¿Nos recomendarías?">
+        <Campo etiqueta="¿Me recomendarías?">
           <select id="recommend" name="would_recommend">
             <option value="">Elige una opción</option>
             <option value="Sí, sin dudarlo">Sí, sin dudarlo</option>
@@ -54,7 +54,7 @@ export default function DejarUnaResena() {
         </Campo>
         <ProteccionDeDatos>
           <p>Protección de datos, en corto: tuaccesible usa lo que escribes aquí para publicar tu reseña, siempre con tu autorización y después de revisarla.</p>
-          <p>El formulario lo procesa Web3Forms, un proveedor con servidores en Estados Unidos. Puedes retirar la autorización o pedir que borremos la reseña cuando quieras escribiendo a <EnlaceCorreo />. El detalle completo está en la <a href="/privacidad/">política de privacidad</a>.</p>
+          <p>El formulario lo procesa Web3Forms, un proveedor con servidores en Estados Unidos. Puedes retirar la autorización o pedir que borre la reseña cuando quieras escribiendo a <EnlaceCorreo />. El detalle completo está en la <a href="/privacidad/">política de privacidad</a>.</p>
         </ProteccionDeDatos>
         <Boton tipo="submit">Enviar reseña</Boton>
       </FormularioWeb3Forms>

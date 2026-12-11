@@ -47,7 +47,7 @@ export function Alerta({ texto, accion }) {
 }
 
 /* Region de estado: lo que pasa sin que la persona tenga que buscarlo
-   ("Analizando...", "Anotamos tu pedido"). Se ve en la pagina donde ocurre
+   ("Analizando...", "Anoté tu pedido"). Se ve en la pagina donde ocurre
    y NVDA lo lee cuando termina de hablar, sin interrumpir. Vacia, no ocupa
    lugar. */
 export function Estado({ children }) {

@@ -44,7 +44,7 @@ export default function LegalRequirements() {
             <p><strong>Microenterprise exemption:</strong> it covers only those that provide services. A microenterprise is one that employs fewer than 10 people and also meets one of these two conditions: annual turnover of no more than 2 million euros, or an annual balance sheet total of no more than 2 million. Either one is enough. Anyone who manufactures or distributes covered products is not exempt, even as a microenterprise.</p>
             <p><strong>What the law does give you.</strong> You can keep using until June 28, 2030 the products you were already lawfully using before June 28, 2025. Contracts signed before that date run until they expire, up to a maximum of five years. And there's the disproportionate burden exception, which has to be documented and reviewed every five years. It isn't an open door, but it is a door.</p>
           </Desplegable>
-          <p>The EAA requires CE marking and a declaration of conformity for covered <strong>products</strong>. For <strong>services</strong> there is no official certificate. We explain it in <a href="/en/web-accessibility-certificate/">which web accessibility certificates exist</a>.</p>
+          <p>The EAA requires CE marking and a declaration of conformity for covered <strong>products</strong>. For <strong>services</strong> there is no official certificate. I explain it in <a href="/en/web-accessibility-certificate/">which web accessibility certificates exist</a>.</p>
         </div>
       </Seccion>
       <Seccion numero="02" titulo="Operating in Spain" id="spain">
@@ -70,7 +70,7 @@ export default function LegalRequirements() {
       <Seccion numero="04" titulo="Working with the Argentine State" id="argentina">
         <div className="prose">
           <p><strong>Law 26.653</strong> applies, on access to information on web pages, in force since 2010. The technical standards are set by the National Office of Information Technologies (ONTI).</p>
-          <p><strong>It doesn't usually apply to Argentine private companies in general.</strong> We'd rather tell you that before you consult a lawyer.</p>
+          <p><strong>It doesn't usually apply to Argentine private companies in general.</strong> I'd rather tell you that before you consult a lawyer.</p>
           <Desplegable resumen="Exactly who it binds">
             <ul>
               <li>The national State and its decentralized and autonomous agencies.</li>
@@ -84,11 +84,11 @@ export default function LegalRequirements() {
         </div>
       </Seccion>
       <Banda titulo="Which rules apply to me">
-        <p>Tell us what you sell and in which markets. We'll tell you which framework covers you and since when, at no cost and with no obligation to hire us.</p>
+        <p>Tell me what you sell and in which markets. I'll tell you which framework covers you and since when, at no cost and with no obligation to hire me.</p>
         <p><a href="/en/contact-us/">Ask which regulations apply to me</a> or see the <a href="/en/services/">full service details</a>.</p>
         <p>If you're asked for a certificate, check <a href="/en/web-accessibility-certificate/">which web accessibility certificates exist</a>.</p>
       </Banda>
-      <p><small>This page offers general guidance on the state of the regulations, not legal advice. For a binding interpretation of a particular case, we strongly recommend consulting a professional.</small></p>
+      <p><small>This page offers general guidance on the state of the regulations, not legal advice. For a binding interpretation of a particular case, I strongly recommend consulting a professional.</small></p>
     </>
   );
 }

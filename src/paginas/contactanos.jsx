@@ -6,8 +6,8 @@ import { EnlaceCorreo } from "../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "es",
-  titulo: "Contáctanos",
-  descripcion: "Escríbenos por correo o completa el formulario.",
+  titulo: "Contacto",
+  descripcion: "Escríbeme por correo o completa el formulario.",
   rutaAlternativa: "/en/contact-us/",
 };
 
@@ -16,8 +16,8 @@ export default function Contacto() {
     <>
       <div className="contacto">
         <div className="contacto__intro">
-          <h1>Contáctanos</h1>
-          <p>Escríbenos a <EnlaceCorreo />.</p>
+          <h1>Contacto</h1>
+          <p>Escríbeme a <EnlaceCorreo />.</p>
         </div>
         <FormularioWeb3Forms idioma="es" asunto="Nueva consulta desde tuaccesible.com" confirmacion="/gracias/">
           <Campo etiqueta="Nombre (obligatorio)">
@@ -42,7 +42,7 @@ export default function Contacto() {
           <ProteccionDeDatos>
             <h2>Protección de datos</h2>
             <p>tuaccesible utiliza tu nombre, tu correo y tu mensaje solo para responderte, y los conserva únicamente mientras dure la conversación.</p>
-            <p>El formulario lo procesa Web3Forms, un proveedor con servidores en Estados Unidos, y el mensaje llega a nuestro buzón. Puedes pedir acceso, rectificación o supresión escribiendo a <EnlaceCorreo />. El detalle completo está en la <a href="/privacidad/">política de privacidad</a>.</p>
+            <p>El formulario lo procesa Web3Forms, un proveedor con servidores en Estados Unidos, y el mensaje llega a mi buzón. Puedes pedir acceso, rectificación o supresión escribiendo a <EnlaceCorreo />. El detalle completo está en la <a href="/privacidad/">política de privacidad</a>.</p>
           </ProteccionDeDatos>
           <Boton tipo="submit">Enviar</Boton>
         </FormularioWeb3Forms>

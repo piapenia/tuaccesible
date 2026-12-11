@@ -16,7 +16,7 @@ export default function Analyze() {
   return (
     <>
       <h1>Analyze a page of your site</h1>
-      <p className="lede">An automated accessibility test, a short interview about your site and a PDF report with what we found. No account needed.</p>
+      <p className="lede">An automated accessibility test, a short interview about your site and a PDF report with the results. No account needed.</p>
       {api.configurado ? (
         <>
           <Aviso>
@@ -26,18 +26,18 @@ export default function Analyze() {
         </>
       ) : (
         <Aviso>
-          <strong>This service is in preparation.</strong> It can't be used from this page yet. In the meantime, you can ask us to review your
+          <strong>This service is in preparation.</strong> It can't be used from this page yet. In the meantime, you can ask me to review your
           site from the <a href="/en/contact-us/">contact page</a>.
         </Aviso>
       )}
 
-      <Seccion numero="01" titulo="What we keep and for how long">
+      <Seccion numero="01" titulo="What I keep and for how long">
         <div className="prose">
           <ul>
             <li>The address of the page you analyze, without parameters or fragment, and the date of the analysis.</li>
-            <li>If you give us feedback or ask for a meeting, also the score, the comment and the request.</li>
+            <li>If you give me feedback or ask for a meeting, also the score, the comment and the request.</li>
             <li>The test results and the interview conversation stay in memory for one hour, to build the report, and are then deleted.</li>
-            <li>We don't ask for your name or email.</li>
+            <li>I don't ask for your name or email.</li>
           </ul>
         </div>
       </Seccion>
@@ -52,7 +52,7 @@ export default function Analyze() {
             </li>
             <li>The interview questions and the explanations in the report are written by a language model, which can make mistakes.</li>
             <li>
-              The report doesn't replace an audit. If you need one, see our <a href="/en/services/">services</a>.
+              The report doesn't replace an audit. If you need one, see my <a href="/en/services/">services</a>.
             </li>
           </ul>
         </div>
