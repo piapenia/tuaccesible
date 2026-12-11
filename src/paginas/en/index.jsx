@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <>
       <div className="portada">
-        <h1 className="portada__titulo">Accessibility audits by screen reader users</h1>
+        <h1 className="portada__titulo">Accessibility audits with tailored automated and manual testing</h1>
         <p className="lede">WCAG and EN 301 549 audits, team training, and support so accessibility is part of the process from the start. We work with companies in the United States, Spain and Latin America.</p>
         <div className="portada__accion">
           <div className="portada__botones">
