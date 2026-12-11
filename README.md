@@ -119,7 +119,7 @@ npx pa11y-ci --config .pa11yci-axe.cjs
   - `componentes/`: lo que comparten las páginas.
     - `Sitio.jsx`: el esqueleto visible de todas las páginas: enlace para saltar al contenido, cabecera (con el aviso de idioma dentro, para que el lector de pantalla lo encuentre en una región), contenido y pie.
     - `Encabezado.jsx`, `PieDePagina.jsx`, `AvisoIdioma.jsx` y `Logo.jsx`: las partes de ese esqueleto.
-    - `Boton.jsx`, `Tarjetas.jsx`, `Seccion.jsx`, `Banda.jsx`, `Credenciales.jsx`, `Campo.jsx`, `Aviso.jsx`, `Desplegable.jsx`, `Icono.jsx` y `DatosEstructurados.jsx`: piezas para usar dentro de las páginas (ver "Piezas que ya existen").
+    - `Boton.jsx`, `Tarjetas.jsx`, `Seccion.jsx`, `Banda.jsx`, `Credenciales.jsx`, `Campo.jsx`, `Aviso.jsx`, `Desplegable.jsx`, `Indice.jsx`, `EnlaceCorreo.jsx`, `Icono.jsx` y `DatosEstructurados.jsx`: piezas para usar dentro de las páginas (ver "Piezas que ya existen").
     - `formularios/`: `FormularioWeb3Forms.jsx` y `ProteccionDeDatos.jsx`, para los formularios de contacto y de reseñas.
     - `Isla.jsx`: marca una parte interactiva (ver "Partes interactivas: las islas").
   - `islas/`: los componentes interactivos y su lista, `registro.js`. Hoy tiene una: `analizador/`, el servicio de testing.
@@ -217,6 +217,8 @@ El contenido es JSX, que se parece mucho a HTML. Las diferencias que aparecen en
 - `<Desplegable resumen="Qué incluye la auditoría exprés">...</Desplegable>`: un bloque que se abre y se cierra, hecho con el `<details>` nativo del navegador.
 - `<FormularioWeb3Forms idioma="es" asunto="Nueva consulta desde tuaccesible.com">...</FormularioWeb3Forms>`: la etiqueta del formulario, los campos ocultos de Web3Forms y la trampa antispam. Dentro van los campos visibles y el botón.
 - `<ProteccionDeDatos>...</ProteccionDeDatos>`: el recuadro de protección de datos que va junto al botón de envío.
+- `<Indice idioma="es" entradas={[["auditoria-expres", "Auditoría exprés"], ...]} />`: el índice del principio de una página larga, con un enlace a cada sección por su `id`.
+- `<EnlaceCorreo />`: el enlace al correo de contacto, con la dirección de `src/sitio.js`. No se escribe el correo a mano en las páginas.
 - `<DatosEstructurados datos={...} />`: un bloque de datos para buscadores (schema.org).
 
 Cada una explica en su archivo cuándo usarla y por qué está hecha así.
@@ -284,6 +286,7 @@ La compilación también se corta en GitHub Actions si encuentra una `VITE_API_U
 
 ## Antes de tocar ciertas cosas
 
+- Cómo trabajar en equipo (ramas, pull requests y qué revisar antes): lee `CONTRIBUTING.md`.
 - Colores, logotipo o tipografía: lee `MARCA.md`.
 - Colores en las clases de Tailwind: solo existen los de la marca (`text-brand`, `bg-surface`, `border-border`…). La paleta de Tailwind está borrada, así que `text-red-500` no genera nada. Un color nuevo va en las cuatro paletas de `src/estilos/global.css`, en el bloque `@theme` de `src/estilos/sitio.css` y en los pares que revisa `tools/verificar-contraste.js`.
 - Scripts, formularios o servicios externos: lee `SEGURIDAD.md` y los comentarios de `src/seguridad.js`, donde vive la política de seguridad de contenido. Un script nuevo tiene que vivir en `public/js/` o ser una isla, porque la política no deja cargar scripts de otros dominios ni escritos dentro del HTML.
