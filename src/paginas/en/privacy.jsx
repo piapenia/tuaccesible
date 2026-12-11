@@ -1,4 +1,5 @@
 import { Indice } from "../../componentes/Indice.jsx";
+import { EnlaceCorreo } from "../../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "en",
@@ -29,7 +30,7 @@ export default function Privacy() {
       />
       <div className="prose">
         <h2 id="who-handles-your-data">Who handles your data</h2>
-        <p>The data controller is María Pía Peña Foissac, who runs this site under the name tuaccesible. For anything to do with your data, email <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>.</p>
+        <p>The data controller is María Pía Peña Foissac, who runs this site under the name tuaccesible. For anything to do with your data, email <EnlaceCorreo />.</p>
         <p>tuaccesible works from Argentina, which is covered by a European Commission adequacy decision. In practice, that means a client in the European Union can send us personal data without signing standard contractual clauses or putting any other transfer mechanism in place.</p>
         <h2 id="what-we-collect">What we collect and what for</h2>
         <p>Only what you type in yourself. This site has no user accounts, no shopping cart, no members-only area, and no forms beyond the two below.</p>
@@ -67,7 +68,7 @@ export default function Privacy() {
           <li>Get a copy in a format you can take elsewhere (data portability).</li>
           <li>Withdraw any consent you've given, without giving a reason.</li>
         </ul>
-        <p>Email <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a> and we'll answer within one month at the latest.</p>
+        <p>Email <EnlaceCorreo /> and we'll answer within one month at the latest.</p>
         <p>If you think we're mishandling your data, you can lodge a complaint with your country's data protection authority. In Spain that's the <span lang="es">Agencia Española de Protección de Datos</span>; elsewhere in the EU, your national supervisory authority.</p>
         <h2 id="changes">Changes to this policy</h2>
         <p>If anything changes, the date above changes too. If the change affects what we do with your data rather than just the wording, we say so on this page.</p>

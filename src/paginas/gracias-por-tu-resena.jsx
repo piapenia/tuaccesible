@@ -1,3 +1,5 @@
+import { EnlaceCorreo } from "../componentes/EnlaceCorreo.jsx";
+
 export const pagina = {
   idioma: "es",
   titulo: "Gracias por tu reseña",
@@ -12,7 +14,7 @@ export default function GraciasPorTuResena() {
       <h1>Gracias por tu reseña</h1>
       <p className="lede">La recibimos y la revisaremos antes de publicarla en <a href="/casos-de-exito/">casos de éxito</a>.</p>
       <div className="prose">
-        <p>Si quieres corregir algo o retirar tu autorización, escríbenos a <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>.</p>
+        <p>Si quieres corregir algo o retirar tu autorización, escríbenos a <EnlaceCorreo />.</p>
       </div>
     </>
   );

@@ -3,6 +3,7 @@ import { Seccion } from "../componentes/Seccion.jsx";
 import { Banda } from "../componentes/Banda.jsx";
 import { Boton } from "../componentes/Boton.jsx";
 import { Indice } from "../componentes/Indice.jsx";
+import { EnlaceCorreo } from "../componentes/EnlaceCorreo.jsx";
 
 export const pagina = {
   idioma: "es",
@@ -129,7 +130,7 @@ export default function Servicios() {
         </div>
       </Seccion>
       <Banda>
-        <p><a href="/contactanos/">Escribir a tuaccesible</a> o directo a <a href="mailto:contacto@tuaccesible.com">contacto@tuaccesible.com</a>.</p>
+        <p><a href="/contactanos/">Escribir a tuaccesible</a> o directo a <EnlaceCorreo />.</p>
       </Banda>
     </>
   );
