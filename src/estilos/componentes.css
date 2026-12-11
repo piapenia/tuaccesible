@@ -273,7 +273,53 @@
     border-radius: 6px;
   }
   .main-nav a[aria-current="page"] { border-color: var(--brand); }
+
+  /* Menu plegable (public/js/navegacion.js). Solo con JavaScript: el boton
+     sale con hidden y la clase con-menu la pone el script. Cerrado, el
+     boton queda a la derecha de la marca, en la misma fila; abierto, el
+     menu toma la fila entera debajo, con el boton arriba a la derecha. */
+  .con-menu .main-nav {
+    flex-basis: auto;
+    margin-inline-start: auto;
+  }
+  .con-menu .main-nav:has(.menu-boton[aria-expanded="true"]) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.75rem;
+    flex-basis: 100%;
+  }
+  .con-menu .main-nav:has(.menu-boton[aria-expanded="true"]) ul { width: 100%; }
+  .con-menu .menu-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.875rem;
+    font: inherit;
+    font-weight: 600;
+    color: var(--text);
+    background: transparent;
+    border: 1px solid var(--text-muted);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .con-menu .menu-boton:hover {
+    color: var(--brand);
+    border-color: var(--brand);
+  }
+  .con-menu .menu-boton[aria-expanded="true"] { border-color: var(--brand); }
+  .con-menu .menu-boton .icono { font-size: 1.25em; }
+  .con-menu .menu-boton[aria-expanded="false"] + ul { display: none; }
+
+  /* "Volver arriba" no flota mientras la persona esta en la primera
+     pantalla, donde tapaba la presentacion: queda al final del pie. El
+     script le pone volver-arriba--flota al bajar media pantalla. */
+  .con-volver .site-footer .volver-arriba:not(.volver-arriba--flota) { position: static; }
 }
+
+/* En pantalla ancha el boton del menu no hace falta: el menu entra entero. */
+.menu-boton { display: none; }
 
 
 /* ---- PieDePagina.jsx --------------------------------------------------- */
@@ -693,12 +739,25 @@
   border-inline-start: 3px solid var(--accent);
 }
 
+/* La foto de quien audita, con su presentacion debajo. La foto va mas
+   chica que en la pagina de auditores: aca acompana, no es el tema. */
+.portada__autora { margin: 2.5rem 0 0; }
+.portrait--portada {
+  max-width: 10rem;
+  margin: 0 0 1.25rem;
+}
+.portada__autora .portada__nota { margin: 0; }
+
 @media (min-width: 64rem) {
   .portada {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
+    /* La foto con su texto ocupa la columna derecha en las filas 2 y 3 y es
+       mas alta que la presentacion. El sobrante va a la fila 3 (1fr), asi
+       los botones quedan pegados a la presentacion y no se separan. */
+    grid-template-rows: auto auto 1fr auto;
     column-gap: 2rem;
-    align-items: end;
+    align-items: start;
   }
   .portada__titulo {
     grid-column: 1 / span 10;
@@ -706,9 +765,10 @@
   }
   .portada .lede { grid-column: 1 / span 7; margin: 0; }
   .portada__accion { grid-column: 1 / span 7; }
-  .portada__nota {
+  .portada__autora {
     grid-column: 9 / -1;
     grid-row: 2 / span 2;
+    align-self: end;
     margin: 0;
   }
   .portada .credenciales { grid-column: 1 / -1; }

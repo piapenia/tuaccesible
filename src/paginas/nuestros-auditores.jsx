@@ -24,7 +24,7 @@ export default function Equipo() {
         ]}
       />
       <div className="perfil">
-        <img className="portrait" src="/img/maria-pia.jpg" width="1458" height="1534" alt="" />
+        <img className="portrait" src="/img/maria-pia.jpg" width="600" height="600" alt="Foto de María Pía Peña Foissac" />
         <div className="prose perfil__texto">
           <p>Soy ciega total, uso un lector de pantalla desde hace más de trece años. No es una herramienta que abro para trabajar: es mi forma principal de acceder a todo lo digital, todos los días, dentro y fuera de esta consultora. Cuando pruebo tu producto con NVDA, lo estoy usando como uso todo lo demás.</p>
           <p>Trabajo con NVDA, JAWS, el Narrador de Windows y TalkBack en Android, y con navegación exclusivamente por teclado. Esa es la parte del trabajo donde aparecen las barreras que ninguna herramienta automática marca.</p>

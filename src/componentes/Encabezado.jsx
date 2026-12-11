@@ -1,4 +1,4 @@
-import { Languages, SlidersHorizontal } from "lucide-react";
+import { Languages, Menu, SlidersHorizontal } from "lucide-react";
 import { AvisoIdioma } from "./AvisoIdioma.jsx";
 import { Icono } from "./Icono.jsx";
 import { Logo } from "./Logo.jsx";
@@ -22,10 +22,13 @@ import { navegacion } from "../navegacion.js";
    El aviso de idioma va adentro, despues de la franja, para que quede
    dentro de la region de la cabecera (ver AvisoIdioma.jsx).
 
-   El menu esta siempre a la vista, sin boton de hamburguesa: son siete
-   enlaces, y un menu escondido es un paso mas para todo el mundo y un
-   control con estado que mantener. En pantalla chica se acomoda en una
-   grilla de casillas de 44 px de alto (src/estilos/componentes.css).
+   En pantalla ancha el menu esta siempre a la vista. En pantalla chica las
+   siete casillas ocupaban media pantalla y empujaban el boton "Pedir
+   presupuesto" fuera de la primera vista, asi que ahi el menu se pliega
+   detras de un boton "Menu" con aria-expanded (public/js/navegacion.js).
+   El boton sale del servidor con hidden: sin JavaScript no aparece y el
+   menu queda abierto como grilla de casillas de 44 px de alto
+   (src/estilos/componentes.css).
 
    La pagina actual se marca con aria-current="page"; el CSS la subraya y la
    pone en negrita para que el color no sea el unico indicador.
@@ -63,7 +66,11 @@ export function Encabezado({ idioma, ruta, rutaAlternativa }) {
           </span>
         </a>
         <nav className="main-nav" aria-label={en ? "Main" : "Principal"}>
-          <ul>
+          <button type="button" className="menu-boton" aria-expanded="true" aria-controls="menu-principal" hidden>
+            <Icono de={Menu} />
+            {en ? "Menu" : "Menú"}
+          </button>
+          <ul id="menu-principal">
             {navegacion[idioma].map((item) => (
               <li key={item.url}>
                 <a href={item.url} aria-current={item.url === ruta ? "page" : undefined}>

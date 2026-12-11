@@ -60,7 +60,7 @@ export default function Services() {
               <li>If the same failure comes from a component repeated across the site, we report it once, with the list of screens where it shows up. Your team sees the real workload: one fix, not a hundred.</li>
               <li>The full criteria table, including what does pass. It's the basis for an accessibility statement and what you'll be asked for when a client or a lawyer wants evidence.</li>
               <li>Level AAA suggested wherever it's achievable.</li>
-              <li>Two readings: before delivery, another person on the team reviews the priorities.</li>
+              <li>Two readings: before delivery, another person reviews the priorities.</li>
               <li>A wrap-up call to go through the findings with anyone from your team you'd like to bring in.</li>
             </ul>
             <p><strong>How it differs from the Express audit:</strong> the Express audit tells you whether you have a problem. This one tells you exactly which, where and with what priority.</p>

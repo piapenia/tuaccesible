@@ -41,7 +41,7 @@ export default function OurAuditors({ ruta }) {
         ]}
       />
       <div className="perfil">
-        <img className="portrait" src="/img/maria-pia.jpg" width="1458" height="1534" alt="" />
+        <img className="portrait" src="/img/maria-pia.jpg" width="600" height="600" alt="Photo of María Pía Peña Foissac" />
         <div className="prose perfil__texto">
           <p>I'm totally blind, and I've used a screen reader for more than thirteen years. It isn't a tool I open to work: it's my main way of accessing everything digital, every day, inside and outside this consultancy. When I test your product with NVDA, I'm using it the way I use everything else.</p>
           <p>I work with NVDA, JAWS, Windows Narrator and TalkBack on Android, and with keyboard-only navigation. That's the part of the job where the barriers no automated tool flags show up.</p>
